@@ -27,18 +27,18 @@ namespace CppSnippetPad
             catch { /* not important */ }
         }
 
-        /// <summary>e.g. D:\CRYENGINE_Source-5.7.1broken\Code\Sandbox\Plugins</summary>
+        /// <summary>e.g. D:\CRYENGINE_Source-5.7.1\Code\Sandbox\Plugins</summary>
         public static string EditorPlugins { get => Read("save-editor-plugins.txt"); set => Write("save-editor-plugins.txt", value); }
 
-        /// <summary>e.g. C:\Users\g\Documents\CRYENGINE Projects\svfire\Code</summary>
+        /// <summary>e.g. C:\Users\you\Documents\CRYENGINE Projects\MyGame\Code</summary>
         public static string GameCode { get => Read("save-game-code.txt"); set => Write("save-game-code.txt", value); }
 
         // ---- the REAL project: read only. The AI reads these; new files never go here (they go to the save folders above). ----
 
-        /// <summary>The engine you build, its top folder (has Code and Tools\CMake), e.g. D:\CRYENGINE_Source-5.7.1broken. Read only.</summary>
+        /// <summary>The engine you build, its top folder (has Code and Tools\CMake), e.g. D:\CRYENGINE_Source-5.7.1. Read only.</summary>
         public static string RealEngine { get => Read("real-engine.txt"); set => Write("real-engine.txt", value); }
 
-        /// <summary>The real game project's Code folder, e.g. C:\Users\g\Documents\CRYENGINE Projects\svfire\Code. Read only.</summary>
+        /// <summary>The real game project's Code folder, e.g. C:\Users\you\Documents\CRYENGINE Projects\MyGame\Code. Read only.</summary>
         public static string RealGameCode { get => Read("real-game-code.txt"); set => Write("real-game-code.txt", value); }
 
         /// <summary>True when at least one real folder is set and exists: the agent then reads only the real project.</summary>

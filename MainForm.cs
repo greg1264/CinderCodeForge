@@ -5905,7 +5905,7 @@ namespace CppSnippetPad
             {
                 Dock = DockStyle.Fill,
                 Text = prefillFolder ?? _lastSaveAllFolder ?? (_currentFile != null ? Path.GetDirectoryName(_currentFile) : ""),
-                PlaceholderText = @"e.g. D:\CRYENGINE_Source-5.7.1broken\Code\Sandbox\Plugins\EditorSimpleConvertDDS",
+                PlaceholderText = @"e.g. D:\CRYENGINE_Source-5.7.1\Code\Sandbox\Plugins\EditorSimpleConvertDDS",
             };
             var browseBtn = new Button { Text = "Browse...", AutoSize = true };
             folderRow.Controls.Add(new Label { Text = "Folder:", AutoSize = true, Margin = new Padding(3, 7, 3, 3) }, 0, 0);
@@ -6135,12 +6135,12 @@ namespace CppSnippetPad
                 t.Controls.Add(b, 2, row);
                 return box;
             }
-            var realEngineBox = Row(1, "Real engine (top folder):", SaveTargets.RealEngine, @"D:\CRYENGINE_Source-5.7.1broken");
-            var realGameBox = Row(2, "Real game (project folder):", SaveTargets.RealGameCode, @"C:\Users\g\Documents\CRYENGINE Projects\svfire");
+            var realEngineBox = Row(1, "Real engine (top folder):", SaveTargets.RealEngine, @"e.g. D:\CRYENGINE_Source-5.7.1");
+            var realGameBox = Row(2, "Real game (project folder):", SaveTargets.RealGameCode, @"e.g. C:\Users\you\Documents\CRYENGINE Projects\MyGame");
             Heading(3, "SAVE folders: new files from answers go here (\"save\", Save answer files). You copy them into the real project after checking.",
                     "  FOLDER: EditorSimpleXxx  ->  Editor plugins save folder\\EditorSimpleXxx      FOLDER: game/Components  ->  Game code save folder\\Components");
-            var editorBox = Row(4, "Editor plugins save folder:", SaveTargets.EditorPlugins, @"D:\Cryengine code\Save\Plugins");
-            var gameBox = Row(5, "Game code save folder:", SaveTargets.GameCode, @"D:\Cryengine code\Save\GameCode");
+            var editorBox = Row(4, "Editor plugins save folder:", SaveTargets.EditorPlugins, @"e.g. D:\Cryengine code\Save\Plugins");
+            var gameBox = Row(5, "Game code save folder:", SaveTargets.GameCode, @"e.g. D:\Cryengine code\Save\GameCode");
 
             var ok = new Button { Text = "OK", AutoSize = true, DialogResult = DialogResult.OK };
             var cancel = new Button { Text = "Cancel", AutoSize = true, DialogResult = DialogResult.Cancel };
