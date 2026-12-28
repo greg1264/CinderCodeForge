@@ -1,0 +1,1 @@
+1.18 Gamepad and keyboard in one graph: Bind a pad button to the same action name as a key, so one graph plays with either. The sticks look, climb and work the menus by themselves.

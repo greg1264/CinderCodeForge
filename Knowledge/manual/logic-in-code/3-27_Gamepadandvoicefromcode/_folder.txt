@@ -1,0 +1,1 @@
+3.27 Gamepad and voice from code: Bind pad keys, read the sticks and run voice chat from C++, with no graph.

@@ -1,0 +1,18 @@
+# Index: manual/built-in/7-10_Standardfunctions
+- manual/built-in/7-10_Standardfunctions/00_Overview - Schematyc's own math, text, Bool, number, vector, rotation, camera and Log functions.
+- manual/built-in/7-10_Standardfunctions/01_StandardFunctionsInDetail - 242 functions in 18 groups, read from CrySchematyc's CoreEnv.
+- manual/built-in/7-10_Standardfunctions/02_Bool - Bool: Node and pins, Flip, And, XOR, Equal, NotEqual, ToInt32
+- manual/built-in/7-10_Standardfunctions/03_Int32 - Int32: Node and pins, Add, Subtract, Multiply, Divide, Modulus, Random
+- manual/built-in/7-10_Standardfunctions/04_UInt32 - UInt32: Node and pins, Add, Subtract, Multiply, Divide, Modulus, Random
+- manual/built-in/7-10_Standardfunctions/05_Int64 - Int64: Node and pins, Add, Subtract, Multiply, Divide, Modulus, Random
+- manual/built-in/7-10_Standardfunctions/06_UInt64 - UInt64: Node and pins, Add, Subtract, Multiply, Divide, Modulus, Random
+- manual/built-in/7-10_Standardfunctions/07_Float - Float: Node and pins, Add, Subtract, Multiply, Divide, Clamp, Modulus
+- manual/built-in/7-10_Standardfunctions/08_Double - Double: Node and pins, Add, Subtract, Multiply, Divide, Clamp, Modulus
+- manual/built-in/7-10_Standardfunctions/09_StringGUID - String, GUID: Node and pins, Append, Tokenize, Equal, NotEqual, Node and pins, Equal
+- manual/built-in/7-10_Standardfunctions/10_Vector2 - Vector2: Node and pins, Create, Expand, Node and pins, Length, LengthSq, Distance
+- manual/built-in/7-10_Standardfunctions/11_Vector3 - Vector3: Node and pins, Create, Expand, Length, LengthSq, Distance, DistanceSq
+- manual/built-in/7-10_Standardfunctions/12_Rotation - Rotation: Node and pins, Multiply, CreateFromAngles3, CreateFromAngles, CreateFromAnglesInDegrees, CreateFromAnglesInRadians, T...
+- manual/built-in/7-10_Standardfunctions/13_Angle - Angle: Node and pins, CreateFromDegrees, CreateFromRadians, ToDegrees, ToRadians, Sin, ArcSin
+- manual/built-in/7-10_Standardfunctions/14_3DAngle - 3D Angle: Node and pins, Create, CreateFromDegrees, CreateFromRadians, ToDegrees, ToRadians, Expand
+- manual/built-in/7-10_Standardfunctions/15_TransformLog - Transform, Log: Node and pins, Multiply, Create, Expand, TransformVector3, Node and pins, **Comment** ['m', 'In: Message, Stream']
+- manual/built-in/7-10_Standardfunctions/16_CameraRaycast - Camera, Raycast: Node and pins, GetCurrentCamera, GetRotation, GetTransform, ScreenToWorld, Node and pins, RayCast

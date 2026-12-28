@@ -1,0 +1,1 @@
+1.16 AI enemies and teams: Put AIs on a side, spawn them from zones, and let them see, wander, call for help and shoot.

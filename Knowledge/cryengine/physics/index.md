@@ -1,0 +1,25 @@
+# Index: cryengine/physics
+- cryengine/physics/BrushesAreNotEntities - Brushes and plants are render nodes: how to find out which model was hit.
+- cryengine/physics/CharacterPhysics - Ask whether a character is in the air, and hold him still without taking his capsule away.
+- cryengine/physics/CollisionEvents - Read who hit whom, where and how hard, and calm down the flood of events.
+- cryengine/physics/EntityFromRayHit - Get the entity that was hit, also for character capsules, and find a component on it or on what it belongs to.
+- cryengine/physics/FindTheGround - A ray straight down from above the spot, so things stand on the ground and not in it.
+- cryengine/physics/HingeOrBallJoint - A joint between two physical bodies, or between a body and the world.
+- cryengine/physics/IgnoreOnePair - Switch off the contact between one pair and leave all other collisions alone.
+- cryengine/physics/LineOfSight - Cast a ray between two entities that isn't stopped by either of them.
+- cryengine/physics/MassAndDamping - Change mass, damping or gravity of one body while the game runs.
+- cryengine/physics/MiddleOfAnEntity - An origin is often at a corner or on the floor: use the bounds for aiming and for distance.
+- cryengine/physics/MoveAPhysicsBody - Put a rigid body or a vehicle somewhere else without it being pulled back or keeping its speed.
+- cryengine/physics/PhysicalizeAMesh - Turn a mesh in a slot into a static or a movable body from code.
+- cryengine/physics/PushThings - Impulses scaled by mass and frame time, so a setting feels the same on every object.
+- cryengine/physics/Ragdoll - Switch from animation to physics when a character dies.
+- cryengine/physics/RayFromCrosshair - A ray from the camera being drawn, so it matches the crosshair.
+- cryengine/physics/RayTypes - Pick the right flags so the ray hits walls, people or water and nothing else.
+- cryengine/physics/ReadSpeed - Read speed, spin and how deep a body is under water; living characters use another struct.
+- cryengine/physics/SetSpeedDirectly - Give a body an exact speed in one step, without knowing its mass.
+- cryengine/physics/SphereSweep - Test a sphere along a path, for melee, cameras and "would it fit".
+- cryengine/physics/StaticColliderFromModel - Show a .cgf on the entity and make it a solid static object.
+- cryengine/physics/SurfaceUnderTheHit - From a ray hit to the surface name, for sounds and effects.
+- cryengine/physics/TerrainIsOneBody - The whole terrain is a single physical body, so skipping it skips every hill.
+- cryengine/physics/WakeItUp - Physics puts still bodies to sleep. After that a new gravity or a pedal does nothing until you wake it.
+- cryengine/physics/WhoIsInside - Find entities in a volume with physics, then test the exact shape.

@@ -1,0 +1,1 @@
+7.7 Entities, timers and Sensor Volume: The Entity nodes every class has, the timer action, the debug text action, and Sensor Volume.

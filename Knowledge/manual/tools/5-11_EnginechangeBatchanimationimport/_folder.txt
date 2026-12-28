@@ -1,0 +1,1 @@
+5.11 Engine change: Batch animation import: Many Mixamo FBX animations at once, named for the Animation Sets and listed on one skeleton. Needs the engine built from source.

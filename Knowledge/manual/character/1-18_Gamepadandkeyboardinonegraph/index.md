@@ -1,0 +1,11 @@
+# Index: manual/character/1-18_Gamepadandkeyboardinonegraph
+- manual/character/1-18_Gamepadandkeyboardinonegraph/00_Overview - Bind a pad button to the same action name as a key, so one graph plays with either. The sticks look, climb and work the menus b...
+- manual/character/1-18_Gamepadandkeyboardinonegraph/01_GamepadAndKeyboardInOneGraphInDetail - The Input component turns keys into action names, and a graph only ever sees the name: On Action Pressed says walkforward, not W.
+- manual/character/1-18_Gamepadandkeyboardinonegraph/02_TheEngineChange - Stock CRYENGINE 5.7 allowed one key per action name from a graph.
+- manual/character/1-18_Gamepadandkeyboardinonegraph/03_TwoKindsOfPadInput - Two kinds of pad input: Kind, Buttons, Up /, Down / Left / Right, Trigger Button, Axes, X Axis / Y Axis
+- manual/character/1-18_Gamepadandkeyboardinonegraph/04_ButtonsTheSameNameNothingElseToWire - A stick direction used as a button walks at one speed, like a key.
+- manual/character/1-18_Gamepadandkeyboardinonegraph/05_AxesOneActionWithAValue - For speed by how far the stick is pushed, bind Left Thumb Y Axis to a name of its own, say walk, with Receive Hold Events ticked.
+- manual/character/1-18_Gamepadandkeyboardinonegraph/06_ComponentsThatReadThePadThemselves - These listen to the pad directly, the same way they listen to keys, so they need no Register node.
+- manual/character/1-18_Gamepadandkeyboardinonegraph/07_PlayerMouseYawStickSettings - Every Set lasts until game mode ends, then the Properties value comes back (chapter 3.16).
+- manual/character/1-18_Gamepadandkeyboardinonegraph/08_StartAndTheMenu - With Start Toggles Menu on, Simple UI Menu opens and closes on Start by itself.
+- manual/character/1-18_Gamepadandkeyboardinonegraph/09_WhenItDoesNotWork - When it does not work: Problem, W stopped working after adding pad nodes, The pad does nothing, The view drifts with the pad un...

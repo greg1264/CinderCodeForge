@@ -1,0 +1,21 @@
+# Visual Studio and build output
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.binlog
+*.log
+
+# AI models are downloaded by each user, never uploaded
+*.gguf
+models/
+
+# Leftovers
+*.bak
+*.tmp
+Thumbs.db
+desktop.ini
+
+# Private AI chat exports
+*transcript*.md

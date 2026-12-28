@@ -1,0 +1,1 @@
+5.10 CryMetaGen: Make the .cryasset files the Asset Browser needs, for one folder.

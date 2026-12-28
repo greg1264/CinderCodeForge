@@ -1,0 +1,22 @@
+# Index: manual/logic-in-schematyc
+- manual/logic-in-schematyc/4-15_Climbinginagraph/ (4 files) - 4.15 Climbing in a graph: Which graph gets which climb nodes, the use key, and animations from the climb signals.
+- manual/logic-in-schematyc/4-21_PlacingmodelsingameBrushSpawner/ (5 files) - 4.21 Placing models in game: Brush Spawner: A ghost model follows the screen centre on a snap grid; a key or a graph places a solid piece there. Picked and placed from graphs.
+- manual/logic-in-schematyc/4-4_Signalsbyname/ (5 files) - 4.4 Signals by name: Talk between entities with named signals: Vehicle Signal, Raycast Signal, Player Action Signal.
+- manual/logic-in-schematyc/4-10_Gamestartlevelloadandlevelstart - Run set-up at the right moment.
+- manual/logic-in-schematyc/4-11_Commentboxes - Label groups of nodes, like Flow Graph. Needs the source-built engine.
+- manual/logic-in-schematyc/4-12_SetandGetnodes - Change a component's settings from a graph during play: difficulty, power-ups, a slippery road.
+- manual/logic-in-schematyc/4-13_EntityType - Tag an entity as vehicle, door or pickup, so graphs and signals can tell them apart.
+- manual/logic-in-schematyc/4-14_Workedexampletheusekey - One key, three graphs on mplayer: a car gets you in, a door opens, anything else is ignored.
+- manual/logic-in-schematyc/4-16_Takinghitstheplayersside - The player's damage graph: an enemy's shot takes health off, and with no health left the keys stop.
+- manual/logic-in-schematyc/4-17_Usableplantsinagraph - svfire's pickup graph: use on a plant takes it away and adds to an inventory token.
+- manual/logic-in-schematyc/4-18_Readingtheplayergraphboxbybox - A map of svfire's player graph: each comment box does one job, in the order a key press travels. Section 1 has the detail of ea...
+- manual/logic-in-schematyc/4-19_Soundandvoiceinagraph - Play sounds, set volumes and run voice chat from Schematyc, and the same from Flow Graph.
+- manual/logic-in-schematyc/4-1_Whereagraphlives - Know the pieces of a Schematyc entity before you build.
+- manual/logic-in-schematyc/4-20_Padstickasavalue - Walk with the left stick as an axis: one action, its Value tested three ways, into the Move Direction Queue.
+- manual/logic-in-schematyc/4-2_Variablesandgametokens - Pick a variable or a game token, and save tokens between runs.
+- manual/logic-in-schematyc/4-3_Signalsofyourown - Split a graph in two with a signal.
+- manual/logic-in-schematyc/4-5_Gatesanddelays - Carry on only if something is true, or after a wait.
+- manual/logic-in-schematyc/4-6_OnesignaloneSwitch - The pattern almost every graph here uses.
+- manual/logic-in-schematyc/4-7_Functionsandwhentomakeone - Reuse a run of nodes instead of copying it.
+- manual/logic-in-schematyc/4-8_Whenagraphdoesnothing - Work down this list before taking a graph apart.
+- manual/logic-in-schematyc/4-9_LogicAnyandReverseBranch - Join several paths back into one, like Flow Graph.

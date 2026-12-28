@@ -1,0 +1,1 @@
+writing CRYENGINE code: how the user's own working components do it, and what goes wrong

@@ -1,0 +1,11 @@
+# Index: manual/character/1-16_AIenemiesandteams
+- manual/character/1-16_AIenemiesandteams/00_Overview - Put AIs on a side, spawn them from zones, and let them see, wander, call for help and shoot.
+- manual/character/1-16_AIenemiesandteams/01_AIEnemiesAndTeamsInDetail - An svfire AI is one entity with a handful of components, each with one job.
+- manual/character/1-16_AIenemiesandteams/02_WhoFightsWhom - Gameplay Team decides it.
+- manual/character/1-16_AIenemiesandteams/03_AISpawnZone - Every copy of an AI in the level is the same Schematyc class, and saving the class overwrites every copy's settings.
+- manual/character/1-16_AIenemiesandteams/04_SeeingKeepingAndCallingForHelp - Every Search Interval the brain looks for the nearest enemy it can see.
+- manual/character/1-16_AIenemiesandteams/05_WalkingTheAreaWander - With no target, the brain walks to random spots within Wander Radius of where it stood when the game started, at Wander Speed, ...
+- manual/character/1-16_AIenemiesandteams/06_BasicAIBrainSettings - Basic AI Brain settings: Property, Enabled, Automatic Team, Search Radius, Search Interval, Automatically Command Actions, Chas...
+- manual/character/1-16_AIenemiesandteams/07_ItsOwnGunBasicAIWeapon - Every AI of a class shares one graph, so a gun found by name could only ever be held by one of them.
+- manual/character/1-16_AIenemiesandteams/08_ShotsThatLandTeamRaycastHits - Tick Team Raycast Hits on the gun's Advanced Weapon.
+- manual/character/1-16_AIenemiesandteams/09_WhenThePlayerDiesFromCode - Input::Set Player Input Enabled switches an action map off and back on, the way an open menu does.

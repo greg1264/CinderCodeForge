@@ -1,0 +1,1 @@
+4.4 Signals by name: Talk between entities with named signals: Vehicle Signal, Raycast Signal, Player Action Signal.

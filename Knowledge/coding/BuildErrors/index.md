@@ -1,0 +1,13 @@
+# Index: coding/BuildErrors
+- coding/BuildErrors/C1083 - The compiler cannot find a header you #included.
+- coding/BuildErrors/C2039 - The type exists but does not have the member you accessed.
+- coding/BuildErrors/C2065 - The compiler has never seen the name you used.
+- coding/BuildErrors/C2248 - You tried to access a private or protected member from outside the class.
+- coding/BuildErrors/C2664 - A function call has an argument of the wrong type.
+- coding/BuildErrors/CS0029 - The expression type cannot be converted to the target type without an explicit cast or conversion.
+- coding/BuildErrors/CS0103 - The compiler cannot find a type, method, variable, or namespace you used.
+- coding/BuildErrors/CS0122 - The member exists but is not accessible from the current location.
+- coding/BuildErrors/CS0246 - A type or namespace is used but the compiler cannot see it.
+- coding/BuildErrors/CS1061 - The type exists but does not have the member you called.
+- coding/BuildErrors/CS4014 - An async method was called without await (or without being assigned to a Task).
+- coding/BuildErrors/LNK2019 - The compiler saw a declaration but the linker cannot find the definition.

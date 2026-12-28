@@ -1,0 +1,1 @@
+what a component is made of: class, properties, nodes, editor or game, uber files

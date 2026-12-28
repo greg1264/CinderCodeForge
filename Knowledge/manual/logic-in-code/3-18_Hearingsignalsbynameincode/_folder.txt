@@ -1,0 +1,1 @@
+3.18 Hearing signals by name in code: Let a C++ component answer Send Signal By Name with no graph, the way the Door hears the raycast.

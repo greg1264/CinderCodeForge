@@ -1,0 +1,28 @@
+# Index: manual/logic-in-code
+- manual/logic-in-code/3-11_DrivingtheHUDandmenusfromcode/ (11 files) - 3.11 Driving the HUD and menus from code: Do anything a graph does to the HUD or a menu, from C++.
+- manual/logic-in-code/3-14_Animationmovesandsignalsfromcode/ (7 files) - 3.14 Animation, moves and signals from code: Drive animation and the move queue from your own component.
+- manual/logic-in-code/3-15_Soundandabilitiesfromcode/ (9 files) - 3.15 Sound and abilities from code: Play sounds and use abilities from C++.
+- manual/logic-in-code/3-18_Hearingsignalsbynameincode/ (5 files) - 3.18 Hearing signals by name in code: Let a C++ component answer Send Signal By Name with no graph, the way the Door hears the raycast.
+- manual/logic-in-code/3-20_CharacterSelectfromcode/ (6 files) - 3.20 Character Select from code: Pick the player's character, and move the Animation Sets' folders, from C++.
+- manual/logic-in-code/3-21_Everygraphnodefromcode/ (7 files) - 3.21 Every graph node from code: Call any node from C++: global nodes through one header, component nodes on the component itself.
+- manual/logic-in-code/3-22_Interactiveplantsandbrushesfromcode/ (6 files) - 3.22 Interactive plants and brushes from code: The same pickups in C++: what the ray hit, what a model is called, and taking it away.
+- manual/logic-in-code/3-24_AIenemiesandteamsfromcode/ (12 files) - 3.24 AI enemies and teams from code: The same AIs in C++: sides, spawn zones, one AI's brain, its signals and settings, and the death switch.
+- manual/logic-in-code/3-25_Climbingfromcode/ (8 files) - 3.25 Climbing from code: The same climbing in C++: grab, move, let go, change settings, and hear every signal.
+- manual/logic-in-code/3-26_Everysettingfromcode/ (14 files) - 3.26 Every setting from code: Read and change any Properties setting in C++, and have it put back when game mode ends.
+- manual/logic-in-code/3-27_Gamepadandvoicefromcode/ (8 files) - 3.27 Gamepad and voice from code: Bind pad keys, read the sticks and run voice chat from C++, with no graph.
+- manual/logic-in-code/3-7_Tokensnamedsignalsgatesanddelaysincode/ (7 files) - 3.7 Tokens, named signals, gates and delays in code: The code side of what graphs use most.
+- manual/logic-in-code/3-8_Fourfeaturesframebyframe/ (6 files) - 3.8 Four features, frame by frame: How the HUD, live reload, menu clicks and abilities work inside.
+- manual/logic-in-code/3-9_Thecharacterincodeinstead/ (5 files) - 3.9 The character in code instead: Move and turn the player from C++ rather than graphs.
+- manual/logic-in-code/3-10_Drawingonthescreen - How the HUD, crosshair and menus draw.
+- manual/logic-in-code/3-12_Rulesworthkeeping - The habits that stop quiet bugs.
+- manual/logic-in-code/3-13_Buildingtheenginefromsource - Build CRYENGINE 5.7.1 yourself, to change Sandbox.
+- manual/logic-in-code/3-16_Setnodesthatundothemselves - A Set node that changes a property during play and puts it back when game mode ends.
+- manual/logic-in-code/3-17_EnginechangeSetoncomponentproperties - Set any component property from a graph, the way Get already reads it. Needs the source-built engine.
+- manual/logic-in-code/3-19_Enginechangeplayerineverynamelookup - One change in the engine so its own name lookups answer @player too. Needs the source-built engine.
+- manual/logic-in-code/3-1_TheCodeproject - Where the C++ lives, and how a new file gets built.
+- manual/logic-in-code/3-23_EnginechangePickableplantsgetaraybox - One change in the engine so a ray can hit small Pickable plants. Needs the source-built engine.
+- manual/logic-in-code/3-2_Thepluginentrypoint - What CGamePlugin does when Game.dll loads.
+- manual/logic-in-code/3-3_Anatomyofacomponent - The four parts every component has.
+- manual/logic-in-code/3-4_PropertiesintheSandboxpanel - Add a setting to a component's Properties panel.
+- manual/logic-in-code/3-5_Givingthecomponentnodes - Turn a function into a node in Schematyc.
+- manual/logic-in-code/3-6_Sendingsignalsfromcode - Tell an entity's graph that something happened.

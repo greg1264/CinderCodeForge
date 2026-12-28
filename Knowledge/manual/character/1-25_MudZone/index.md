@@ -1,0 +1,6 @@
+# Index: manual/character/1-25_MudZone
+- manual/character/1-25_MudZone/00_Overview - Mud Zone: a box of mud. Feet and wheels sink, things slow down, footprints and tire ruts appear and busy ground turns rutted, t...
+- manual/character/1-25_MudZone/01_MudZoneInDetail - What counts comes from physics: living = Character (player, AI, animals), wheeled vehicle = Vehicle, rigid body = Object.
+- manual/character/1-25_MudZone/02_Settings - Settings: Group, Box, Size, Offset, Follow Terrain, Edge Fade, Enabled
+- manual/character/1-25_MudZone/03_Nodes - Nodes: Node and pins, Is Entity In Mud, Get Entity Mud, Get In Mud Count / Get In Mud Entity, Set / Is Mud Enabled, Add / Get /...
+- manual/character/1-25_MudZone/04_Signals - From C++: CMudZoneComponent in Components/MudZone.h (Set / Get for every group, put back when game mode ends).

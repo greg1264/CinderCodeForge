@@ -1,0 +1,1 @@
+1.8 Abilities and stamina: Abilities on keys, with mana and cooldowns, and a stamina bar.

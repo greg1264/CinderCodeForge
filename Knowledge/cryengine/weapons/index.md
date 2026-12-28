@@ -1,0 +1,11 @@
+# Index: cryengine/weapons
+- cryengine/weapons/AimWhereTheCrosshairPoints - Find the point under the crosshair with the camera, then aim the muzzle at that point.
+- cryengine/weapons/AmmoAndReload - Ammo counting that can't go below zero or reload twice.
+- cryengine/weapons/AttachToHand - Bind another entity to a bone and let go of it again without a crash.
+- cryengine/weapons/FireModes - One trigger, three ways to fire, with the same rate at any frame rate.
+- cryengine/weapons/HeadshotCheck - Measure how close the shot's line passes to the head joint; the hit point alone is not enough.
+- cryengine/weapons/HealthAndDeath - Take damage so that death happens exactly once and heals or resets come back clean.
+- cryengine/weapons/HitscanShot - Fire a ray from the muzzle that can't hit the shooter or the gun itself.
+- cryengine/weapons/MissOnPurpose - Turn the shot off its true direction by a random angle.
+- cryengine/weapons/ProjectileHit - Handle the collision of a flying entity: ignore the owner, hit once, remove on the next update.
+- cryengine/weapons/TeamsAndFriendlyFire - Compare two teams in one function and let the target decide about the hit.

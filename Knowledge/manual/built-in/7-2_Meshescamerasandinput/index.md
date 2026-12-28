@@ -1,0 +1,11 @@
+# Index: manual/built-in/7-2_Meshescamerasandinput
+- manual/built-in/7-2_Meshescamerasandinput/00_Overview - What the player sees and how keys reach the graph: meshes, animation, cameras, Input, child entities and debug drawing.
+- manual/built-in/7-2_Meshescamerasandinput/01_MeshesCamerasAndInputInDetail - These are the components on mplayer that come with the engine (chapter 1.1): Animated Mesh, Camera and Input, plus the other me...
+- manual/built-in/7-2_Meshescamerasandinput/02_Mesh - A component containing a simple mesh that can not be animated.
+- manual/built-in/7-2_Meshescamerasandinput/03_AnimatedMesh - A component containing a simple mesh that can be animated.
+- manual/built-in/7-2_Meshescamerasandinput/04_AdvancedAnimations - Exposes playback of more advanced animations going through the Mannequin systems.
+- manual/built-in/7-2_Meshescamerasandinput/05_AlembicMesh - A component containing an alembic mesh.
+- manual/built-in/7-2_Meshescamerasandinput/06_CameraRoomscaleVRCamera - Represents a camera that can be activated to render to screen.
+- manual/built-in/7-2_Meshescamerasandinput/07_Input - Exposes support for inputs and action maps.
+- manual/built-in/7-2_Meshescamerasandinput/08_ChildEntity - Spawns an entity of the specified type at creation.
+- manual/built-in/7-2_Meshescamerasandinput/09_DebugDraw - Allows drawing debug information to the screen.

@@ -1,0 +1,6 @@
+# Index: manual/tools/5-8_SimpleTexturematerialsandbuildings
+- manual/tools/5-8_SimpleTexturematerialsandbuildings/00_Overview - Write a material, or fill every slot of a building's material.
+- manual/tools/5-8_SimpleTexturematerialsandbuildings/01_WritingAMaterial - Tick Also write a material (.mtl) and the export writes a material next to the textures, with paths relative to the project's A...
+- manual/tools/5-8_SimpleTexturematerialsandbuildings/02_BuildingMultiMaterial - A building or other large model often has several material slots: walls, trim, glass, and invisible physics proxies.
+- manual/tools/5-8_SimpleTexturematerialsandbuildings/03_WhatThePaneAdds - What the pane adds: Change, Open it from Sandbox, Tools > Simple Texture, Last session comes back, Dialogs start in Assets, Exp...
+- manual/tools/5-8_SimpleTexturematerialsandbuildings/04_GoodToKnow - • Noise textures come out exactly as the exe made them.

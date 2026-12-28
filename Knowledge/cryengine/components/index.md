@@ -1,0 +1,11 @@
+# Index: cryengine/components
+- cryengine/components/DropDownProperty - An enum class with its own ReflectType shows as a list to pick from.
+- cryengine/components/EveryFrameUpdate - There is no Update() method. Ask for events in GetEventMask and handle them in ProcessEvent.
+- cryengine/components/GlobalNode - A free function as a node in a group of its own, usable in every graph.
+- cryengine/components/InGameOrEditor - Update runs in the editor as well. Which check to use.
+- cryengine/components/InitializeMustBeCheap - Initialize runs when the component is added AND every time a property is edited in the editor.
+- cryengine/components/InputTypeDetection - Controller vs keyboard/mouse already exists in svfire: Nodes::Input::IsUsingController() and the Input nodes.
+- cryengine/components/ManyInOneUberFile - Components are compiled in one big file: helpers need a namespace of their own.
+- cryengine/components/MinimalComponent - The smallest complete IEntityComponent: Enabled property + SetEnabled node + one function, matching the app's component template.
+- cryengine/components/PropertyTypes - How to declare properties so they appear correctly in the Properties panel, and the rules the AI must not break.
+- cryengine/components/ScreenKioskPattern - Component that plays an MPEG-1 video onto an entity material so a mesh acts as a 2D picture-in-picture screen.

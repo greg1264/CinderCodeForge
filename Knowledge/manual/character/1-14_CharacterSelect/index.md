@@ -1,0 +1,14 @@
+# Index: manual/character/1-14_CharacterSelect
+- manual/character/1-14_CharacterSelect/00_Overview - One player entity that can be different characters, picked on the New Game menu.
+- manual/character/1-14_CharacterSelect/01_CharacterSelectInDetail - Character Select swaps mplayer's body.
+- manual/character/1-14_CharacterSelect/02_EachCharacterSlot - Each character slot: Property, Name, Character File, Material, Animation Folder From / To, Health, Mana, Stamina
+- manual/character/1-14_CharacterSelect/03_TheOtherProperties - The other properties: Property, Start Character, Save Token, Load Saved At Start
+- manual/character/1-14_CharacterSelect/04_SetsAndFoldersTwoDifferentChoices - An Animation Set is one weapon's clips: pistol, sword, orb, bow.
+- manual/character/1-14_CharacterSelect/05_EachCharactersOwnFolder - Each character gets a folder under objects/Characters, with one folder per weapon inside it, named like the original's.
+- manual/character/1-14_CharacterSelect/06_PickingItOnTheNewGameMenu - The stats page of the New Game menu has a button per character.
+- manual/character/1-14_CharacterSelect/07_MovingTheSetsToTheCharacter - Three ways. Pick one per project.
+- manual/character/1-14_CharacterSelect/08_NodesOnCharacterSelect - Nodes on Character Select: Node, Apply Character, Apply Character Index, Step Character, Apply Saved Character, Get Character, ...
+- manual/character/1-14_CharacterSelect/09_FromAnyGraphAndOnEachAnimationSet - From any graph, and on each Animation Set: Node, Characters::Apply Player Character, Animations::Set Character Folder, Animatio...
+- manual/character/1-14_CharacterSelect/10_SignalIntoMplayersGraph - Signal into mplayer's graph: Signal, Character Changed
+- manual/character/1-14_CharacterSelect/11_WhatASwapDoes - • A weapon in hand is hidden, let go of, and put back on the same joint of the new body about a third of a second later.
+- manual/character/1-14_CharacterSelect/12_WhenItGoesWrong - When it goes wrong: Symptom, has no character named 'enemy', No clips play, and he does not move, could not load ... keeping th...

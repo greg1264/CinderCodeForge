@@ -1,0 +1,15 @@
+# Index: manual/logic-in-code/3-26_Everysettingfromcode
+- manual/logic-in-code/3-26_Everysettingfromcode/00_Overview - Read and change any Properties setting in C++, and have it put back when game mode ends.
+- manual/logic-in-code/3-26_Everysettingfromcode/01_EverySettingFromCodeInDetail - Every Properties setting of the components below has a Set and a Get on the component class.
+- manual/logic-in-code/3-26_Everysettingfromcode/02_HowASettingGoesBackNames - How a setting goes back, Names: Kind of value, Number, bool, enum, Text, file name, Vec3, Character Select slot, Rule, Enabled ...
+- manual/logic-in-code/3-26_Everysettingfromcode/03_WhenAChangeShowsElsewhere - Climber and Climb Point have their Set and Get in chapter 3.25.
+- manual/logic-in-code/3-26_Everysettingfromcode/04_AimZoom - All read live: the next frame or the next right-mouse press.
+- manual/logic-in-code/3-26_Everysettingfromcode/05_Door - Kind, angle, offsets and time act on the next movement frame.
+- manual/logic-in-code/3-26_Everysettingfromcode/06_EntityTypeAndInteractiveModels - Interactive Models takes the slot number, 1 to 8; a wrong number logs a warning and changes nothing.
+- manual/logic-in-code/3-26_Everysettingfromcode/07_CharacterSelect - A character slot is Set and Got whole: get it, change its fields, Set it back.
+- manual/logic-in-code/3-26_Everysettingfromcode/08_SimpleUIMenu - Layout and atlas swap on the next frame, Toggle Key and Keyboard Navigation on the next key, the rest when the menu next opens.
+- manual/logic-in-code/3-26_Everysettingfromcode/09_DebugLog - All picked up on the next frame.
+- manual/logic-in-code/3-26_Everysettingfromcode/10_AISpawnZone - Spawn settings count from the next spawn; a group already out keeps what it has.
+- manual/logic-in-code/3-26_Everysettingfromcode/11_InRange - All read on the next check.
+- manual/logic-in-code/3-26_Everysettingfromcode/12_SkillPoints - Skills, Start Points and Load Saved At Start are read when a game starts; Max Per Skill on the next Spend Point; Save To Tokens...
+- manual/logic-in-code/3-26_Everysettingfromcode/13_TimedParticleAndSimpleAudio - Timed Particle changes count from the next Play Particle; copies already playing keep theirs.

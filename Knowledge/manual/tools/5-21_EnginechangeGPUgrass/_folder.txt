@@ -1,0 +1,1 @@
+5.21 Engine change: GPU grass: Grass the graphics card culls and draws by itself: a couple of draw calls for a whole field instead of thousands. Switched with the console

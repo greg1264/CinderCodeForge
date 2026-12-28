@@ -1,0 +1,6 @@
+# Index: manual/logic-in-schematyc/4-21_PlacingmodelsingameBrushSpawner
+- manual/logic-in-schematyc/4-21_PlacingmodelsingameBrushSpawner/00_Overview - A ghost model follows the screen centre on a snap grid; a key or a graph places a solid piece there. Picked and placed from gra...
+- manual/logic-in-schematyc/4-21_PlacingmodelsingameBrushSpawner/01_PlacingModelsInGameBrushSpawnerInDetail - Brush Spawner lets the player build in game: hay bales, fences, walls.
+- manual/logic-in-schematyc/4-21_PlacingmodelsingameBrushSpawner/02_Settings - Settings: Property, Model, Ghost Material, Blocked Material, Placed Types, Grid Size, Height Offset, Rotate Step
+- manual/logic-in-schematyc/4-21_PlacingmodelsingameBrushSpawner/03_NodesAndSignals - From C++: CBrushSpawnerComponent in Components/BrushSpawner.h has every node as a function, Set and Get for every property, and...
+- manual/logic-in-schematyc/4-21_PlacingmodelsingameBrushSpawner/04_BrushSpawnerInPictures - Brush Spawner: in pictures (4.21 Placing models in game: Brush Spawner)

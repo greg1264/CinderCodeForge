@@ -1,0 +1,1 @@
+1.21 AI that commits: Utility and Retreat: Stops AI flipping between actions, and lets an AI pick Attack, Chase, Retreat or Hold by score: distance, health, ammo and allies.

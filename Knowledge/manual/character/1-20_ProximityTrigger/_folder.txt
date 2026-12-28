@@ -1,0 +1,1 @@
+1.20 Proximity Trigger: A box or sphere that sends a signal when something walks in or out. The Flow Graph proximity trigger as one component. A door can listen wit

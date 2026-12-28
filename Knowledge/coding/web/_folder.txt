@@ -1,0 +1,1 @@
+JavaScript in the page: fetch, cache, safe text, storage

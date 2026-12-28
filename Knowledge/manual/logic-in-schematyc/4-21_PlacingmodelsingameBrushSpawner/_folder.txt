@@ -1,0 +1,1 @@
+4.21 Placing models in game: Brush Spawner: A ghost model follows the screen centre on a snap grid; a key or a graph places a solid piece there. Picked and placed from graphs.

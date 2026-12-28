@@ -1,0 +1,21 @@
+# Index: manual/ui/2-7_TheAtlasEditor
+- manual/ui/2-7_TheAtlasEditor/00_Overview - Name the pictures in an atlas image so menus and the HUD can use them.
+- manual/ui/2-7_TheAtlasEditor/01_TheAtlasEditorInDetail - The Atlas Editor makes and edits atlas XML files: the list of named rectangles the game looks up in a texture.
+- manual/ui/2-7_TheAtlasEditor/02_StartingAnAtlas - Starting an atlas: Step, 1, File > New atlas from image, Yes, File > Open atlas XML, 2, Name
+- manual/ui/2-7_TheAtlasEditor/03_WorkingOnTheCanvas - Working on the canvas: To, Make a new sprite, Select, Move, Resize, Ctrl+arrow, Set a margin
+- manual/ui/2-7_TheAtlasEditor/04_SpriteGroup - Sprite group: Field, Name, X, Y / Width, height, Left, right / Top, bottom, Margins scale with height (pills), Trim to art, Cle...
+- manual/ui/2-7_TheAtlasEditor/05_ButtonStateSprites - A menu button looks for three extra sprites named after its normal one: NAME_hover, NAME_press and NAME_disabled.
+- manual/ui/2-7_TheAtlasEditor/06_StretchPreviewAndAtlasGroup - Stretch preview and Atlas group: Field, Stretch preview, Draw size, Draw size, Sprite's own size, Menu button size, Tint
+- manual/ui/2-7_TheAtlasEditor/07_MenusAndChecks - - File: New atlas from image (Ctrl+N), New empty atlas, Open atlas XML (Ctrl+O), Save (Ctrl+S), Save As, Change preview image, ...
+- manual/ui/2-7_TheAtlasEditor/08_SavingChecking - - Save writes the atlas XML.
+- manual/ui/2-7_TheAtlasEditor/09_TheAtlasEditorPackingArtPuttingArtIn - The Pack menu and the Pack group change the atlas image itself: they put new art in, move it or erase it.
+- manual/ui/2-7_TheAtlasEditor/10_WhereNewArtGoesTidyingUp - - Into free space: never over a sprite, and never over art that no sprite names yet.
+- manual/ui/2-7_TheAtlasEditor/11_WhichImageItPacksOntoSavingPackedArt - Packing works on the game texture: the .dds in Game texture.
+- manual/ui/2-7_TheAtlasEditor/12_TheAtlasEditorCheckF7 - F7, Check on the toolbar, or Check (F7) in the Pack group checks the texture, the sprites, and every HUD and menu layout in the...
+- manual/ui/2-7_TheAtlasEditor/13_WhatItLooksAt - What it looks at: Finds, Game texture missing, No alpha, or BC1 compression, Texture size differs, Picture shown differs, .tif ...
+- manual/ui/2-7_TheAtlasEditor/14_TheAtlasEditorMakeSpriteStartFrom - Pack > Make sprite (Ctrl+M) draws clean UI shapes with real see-through edges, straight into the atlas: rings, crosshairs, arro...
+- manual/ui/2-7_TheAtlasEditor/15_TheSettings - Add to atlas packs it into free space, like Add image files (same-name question included).
+- manual/ui/2-7_TheAtlasEditor/16_TheAtlasEditorModelToSpriteMakingOne - Pack > Model to sprite renders a model into sprites with real see-through edges: top-down RTS units, inventory and weapon icons.
+- manual/ui/2-7_TheAtlasEditor/17_Settings - Settings: Field, Orbit, height, Lens, zoom, Model turn, Light angle, Light, ambient, HDR lighting
+- manual/ui/2-7_TheAtlasEditor/18_HowTheEdgesComeOutSeeThrough27TheAtlasEditorProjectFilesAndP - Each sprite is rendered twice, on black and on white.
+- manual/ui/2-7_TheAtlasEditor/19_PackChangesTheImage - Pack (changes the image): Button, **Add image files…**, **Copy from atlas…**, **Repack…**, **Grow image…**, **Check (F7)**, **D...

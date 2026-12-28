@@ -1,0 +1,11 @@
+# Index: cryengine/math
+- cryengine/math/AnglesAndYaw - Read and build rotations from angles without mixing up the units.
+- cryengine/math/BoxesAabb - Test points against straight and turned boxes.
+- cryengine/math/ColorsZeroToOne - ColorF against ColorB, and accepting both in a property.
+- cryengine/math/DistanceChecks - Compare squared distances, and ignore the height where it doesn't matter.
+- cryengine/math/MatrixBasics - Go from local to world and back, and take a matrix apart.
+- cryengine/math/RandomNumbers - Ranges, chances and points in a circle, and how to get the same result twice.
+- cryengine/math/Rotations - Build, combine and blend rotations, and which side to multiply on.
+- cryengine/math/SmoothAtAnyFrameRate - Why "lerp by 0.1 every frame" is wrong and what to write instead.
+- cryengine/math/Vectors - The handful of vector operations most game code is made of.
+- cryengine/math/WorldToScreen - Put a 2D marker over a 3D point and hide it when it is behind the camera.

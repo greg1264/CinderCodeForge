@@ -1,0 +1,18 @@
+# Index: cryengine/entities
+- cryengine/entities/BoundsAndSize - Read the box around an entity, with a fallback for entities that have none.
+- cryengine/entities/EntityFlags - Which flag to set on spawned entities, and why AddFlags beats SetFlags.
+- cryengine/entities/FindByNameOrPlayer - Let a property name the target, with @player for the player.
+- cryengine/entities/GetOrCreateAComponent - Find or add a component, and why Initialize is too early to trust it.
+- cryengine/entities/GoThroughAllEntities - Walk every entity safely, and not change the world while doing it.
+- cryengine/entities/HideInvisibleOrOff - Three ways to switch an entity off and what each one leaves running.
+- cryengine/entities/IsItPartOfMe - Walk up the parents, so a door handle counts as the door and a held gun as its holder.
+- cryengine/entities/KeepTheId - An entity can be removed at any moment. A stored pointer to it is a crash waiting to happen.
+- cryengine/entities/LinksInTheEditor - Read the named links the level designer draws from one entity to another.
+- cryengine/entities/ListenToAnotherEntity - Get told when some other entity moves, hides or is removed.
+- cryengine/entities/NameGuidOrId - Which of the three to store, and when each one stops being valid.
+- cryengine/entities/ParentAndChild - Hang one entity on another, with or without jumping to it, and let it go again.
+- cryengine/entities/ProximityQuery - Ask the entity grid for a box instead of walking every entity in the level.
+- cryengine/entities/RemoveSafely - Spawned entities can be removed. A placed one must only be hidden while in Sandbox.
+- cryengine/entities/SlotsExplained - What a slot is, how a component gets its own one, and how to move or hide it.
+- cryengine/entities/SpawnAGroup - Even places round a circle on the ground, and two distances so it doesn't flicker.
+- cryengine/entities/SpawnByClassName - Spawn from code by class name, with a unique name, never saved into the level.

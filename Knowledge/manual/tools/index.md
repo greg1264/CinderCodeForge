@@ -1,0 +1,23 @@
+# Index: manual/tools
+- manual/tools/5-10_CryMetaGen/ (6 files) - 5.10 CryMetaGen: Make the .cryasset files the Asset Browser needs, for one folder.
+- manual/tools/5-11_EnginechangeBatchanimationimport/ (10 files) - 5.11 Engine change: Batch animation import: Many Mixamo FBX animations at once, named for the Animation Sets and listed on one skeleton. Needs the engine built from source.
+- manual/tools/5-12_SignalMap/ (8 files) - 5.12 Signal Map: Every signal by name: who sends it, who hears it, and what looks wrong.
+- manual/tools/5-14_EnginechangeBatchmeshimport/ (5 files) - 5.14 Engine change: Batch mesh import: Many FBX files at once into static meshes (.cgf) or skins (.skin), each with its own material. Needs the engine built from source.
+- manual/tools/5-15_EnginechangeglTFandGLBimport/ (7 files) - 5.15 Engine change: glTF and GLB import: Batch Mesh Import and Batch Animation Import take .glb and .gltf files too: Mesh2Motion animals, Khronos samples, Blender exports. No Blende
+- manual/tools/5-16_SimpleNodes/ (13 files) - 5.16 Simple Nodes: Make a Schematyc node, and its Flow Graph twin, by picking pins and a Logic: no C++ to type. Flow nodes with many In and Out pins come ready
+- manual/tools/5-17_Enginechangegameflownodes/ (6 files) - 5.17 Engine change: game flow nodes: Schematyc nodes from game code with many In and Out pins, settings and memory per entity, like Flow Graph nodes. One CrySchematyc change; af
+- manual/tools/5-1_CryLevelGengettingstarted/ (5 files) - 5.1 CryLevelGen: getting started: Point CryLevelGen at a level Sandbox already made.
+- manual/tools/5-21_EnginechangeGPUgrass/ (5 files) - 5.21 Engine change: GPU grass: Grass the graphics card culls and draws by itself: a couple of draw calls for a whole field instead of thousands. Switched with the console
+- manual/tools/5-6_CryLevelGenvegetationsetupsandsafety/ (5 files) - 5.6 CryLevelGen: vegetation, setups and safety: Grow grass and trees from painted layers, and save your setup.
+- manual/tools/5-7_SimpleTexturemakingatexture/ (6 files) - 5.7 Simple Texture: making a texture: Make a CRYENGINE-ready texture set from a photo or noise, inside Sandbox.
+- manual/tools/5-8_SimpleTexturematerialsandbuildings/ (5 files) - 5.8 Simple Texture: materials and buildings: Write a material, or fill every slot of a building's material.
+- manual/tools/5-9_SimpleParticle/ (8 files) - 5.9 Simple Particle: Open, edit and create particle effects in plain words, with a live preview.
+- manual/tools/5-13_SimpleAudio - Set up every sound the game plays: its name, file, group, volume, and 2D or 3D.
+- manual/tools/5-18_SimpleLOD - Finds the models that cost the most when they never switch LOD, and makes LOD files for them. A Sandbox pane: Tools > Simple LOD.
+- manual/tools/5-19_SimpleRender - Records how a level renders over time: frame time, draw calls, triangles, memory and GPU time per stage, in Sandbox or in the r...
+- manual/tools/5-20_Enginechangeautophysicsproxies - Import Mesh: Add Auto Proxies now covers the whole model, even big multi-part ones, and can make simple boxes and cylinders ins...
+- manual/tools/5-2_CryLevelGenterrainandlayers - Make the ground, and paint layers by slope and height.
+- manual/tools/5-3_CryLevelGenroads - Carve roads into the terrain, paint them and line them.
+- manual/tools/5-4_CryLevelGenmodels - Scatter models by rule: trees, rocks, buildings.
+- manual/tools/5-5_CryLevelGenfencesandwalls - Draw a path and fill it with a repeating fence or wall.
+- manual/tools/_ThreeSimpleUIcontrolsSection2doesnotname - Three SimpleUI controls Section 2 does not name

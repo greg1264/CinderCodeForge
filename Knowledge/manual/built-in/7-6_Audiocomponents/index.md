@@ -1,0 +1,11 @@
+# Index: manual/built-in/7-6_Audiocomponents
+- manual/built-in/7-6_Audiocomponents/00_Overview - The engine's audio system components. svfire plays its sounds with Simple Audio instead (chapter 1.9).
+- manual/built-in/7-6_Audiocomponents/01_AudioComponentsInDetail - These belong to the engine's audio system (CryAudio), set up with the Audio Controls Editor.
+- manual/built-in/7-6_Audiocomponents/02_Trigger - Allows for execution of an audio trigger at provided transformation.
+- manual/built-in/7-6_Audiocomponents/03_DefaultTriggerListener - Allows for execution of a default audio trigger.
+- manual/built-in/7-6_Audiocomponents/04_MultiListenerParameter - Defines which Audio Listener(s) will be used on the audio object.
+- manual/built-in/7-6_Audiocomponents/05_SwitchStateSetting - Allows for setting a switch state on all audio objects created by the component this component is attached to.
+- manual/built-in/7-6_Audiocomponents/06_PreloadEnvironment - Used to load/unload a preload request.
+- manual/built-in/7-6_Audiocomponents/07_Occlusion - Used to set the occlusion type.
+- manual/built-in/7-6_Audiocomponents/08_AreaAudio - Area component which delivers positional data in regards to entities interacting with the area this component is attached to.
+- manual/built-in/7-6_Audiocomponents/09_VelocityTracking - Used to toggle absolute or relative velocity tracking.

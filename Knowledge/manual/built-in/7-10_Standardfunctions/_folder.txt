@@ -1,0 +1,1 @@
+7.10 Standard functions: Schematyc's own math, text, Bool, number, vector, rotation, camera and Log functions.

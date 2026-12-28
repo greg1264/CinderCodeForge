@@ -1,0 +1,13 @@
+# Index: manual/ui/2-10_Minimapandworldmap
+- manual/ui/2-10_Minimapandworldmap/00_Overview - A round minimap on the HUD, a big map in the menu, and a blip on anything you choose.
+- manual/ui/2-10_Minimapandworldmap/01_MakingTheMapPicture - The map is a top-down picture of the level, made from the terrain heightmap: height colours plus hill shading.
+- manual/ui/2-10_Minimapandworldmap/02_TheHUDMinimap - Add minimap puts a minimap element in the HUD layout.
+- manual/ui/2-10_Minimapandworldmap/03_MinimapAndWorldMapInDetailWhilePlaying - • On foot the map turns with the camera.
+- manual/ui/2-10_Minimapandworldmap/04_TheMenuMap - • Make a page (for example map), then Add map.
+- manual/ui/2-10_Minimapandworldmap/05_MinimapMarkerTheBlips - Add the Minimap Marker component to any entity: an enemy, the car, a door.
+- manual/ui/2-10_Minimapandworldmap/06_Nodes - Nodes: Node, Set / Get Minimap Range, Set Minimap Rotate, Set / Get Menu Map Range, Set Marker Enabled, Set / Get Marker Sprite...
+- manual/ui/2-10_Minimapandworldmap/07_WhenItGoesWrong - When it goes wrong: Symptom, Blips or arrow are plain squares, Map is black or missing, Re-made picture looks the same, Stripes...
+- manual/ui/2-10_Minimapandworldmap/08_MinimapAndWorldMapOneMapPerLevel - Each level can show its own map picture over its own area.
+- manual/ui/2-10_Minimapandworldmap/09_Steps - Steps: Step, 1, 2, Make from heightmap..., Tools > Map from heightmap..., Save as, Make and use
+- manual/ui/2-10_Minimapandworldmap/10_NodesGlobalGroupMaps - It ends by itself when game mode ends or the level unloads, so the next level starts clean.
+- manual/ui/2-10_Minimapandworldmap/11_MinimapAndWorldMapInGame - Both use the same level picture (Map from heightmap, chapter 2.16) and the same Minimap Marker blips.

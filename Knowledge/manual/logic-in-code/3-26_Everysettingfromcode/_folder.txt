@@ -1,0 +1,1 @@
+3.26 Every setting from code: Read and change any Properties setting in C++, and have it put back when game mode ends.

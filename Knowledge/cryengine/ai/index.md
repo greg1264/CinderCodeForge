@@ -1,0 +1,13 @@
+# Index: cryengine/ai
+- cryengine/ai/AlertOthers - Pass on a target to friends nearby without alarming the whole map.
+- cryengine/ai/DeadStaysDead - A state that only one thing may leave, checked in the place where actions change.
+- cryengine/ai/FaceTheTarget - Yaw from a direction, the short way round, at a turn speed in degrees per second.
+- cryengine/ai/FollowALeader - Set off a bit later than you stop, and look the leader up again when he is gone.
+- cryengine/ai/LeadATarget - Where the target will be when the projectile gets there.
+- cryengine/ai/PickATarget - The nearest one that can be seen, without jumping between two at the same distance.
+- cryengine/ai/RepathOnATimer - Ask for a new path a few times a second and only when the target really moved.
+- cryengine/ai/SpotBeforeChase - Distance first, then angle, then the ray, and forget a lost target only after a while.
+- cryengine/ai/StartAfterTheGraph - Hold back the first signal until the graph listens, about 0.3 seconds into the game.
+- cryengine/ai/StopAndStartMargin - Use two distances: one to stop, a larger one to start again.
+- cryengine/ai/WalkWithNavigation - The navigation component only plans: you move the character with the velocity it asks for.
+- cryengine/ai/WanderWithoutGettingStuck - Pick a point near home, walk there, and give up when it doesn't work.

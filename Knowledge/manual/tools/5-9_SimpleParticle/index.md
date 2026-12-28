@@ -1,0 +1,9 @@
+# Index: manual/tools/5-9_SimpleParticle
+- manual/tools/5-9_SimpleParticle/00_Overview - Open, edit and create particle effects in plain words, with a live preview.
+- manual/tools/5-9_SimpleParticle/01_SimpleParticleInDetail - Simple Particle opens, edits and creates CRYENGINE particle effects (.pfx).
+- manual/tools/5-9_SimpleParticle/02_TheSimpleTab - The middle of the tab lists the selected component's features in groups, such as How many, How long they live and How they look.
+- manual/tools/5-9_SimpleParticle/03_HowAnEffectIsBuilt - An effect is a list of components, and each component is one emitter: one kind of particle, such as flame, glow, smoke or a light.
+- manual/tools/5-9_SimpleParticle/04_ThePreview - The preview: Control, Pause, Restart, Speed, Fit, Show, View, Background
+- manual/tools/5-9_SimpleParticle/05_TheAdvancedTab - • The tree lists components and their features; disabled features are grey, and repeats are numbered (#1, An edit changes only ...
+- manual/tools/5-9_SimpleParticle/06_NewEffectsFromPresets - File > New effect... (Ctrl+N): pick a preset, set the texture, colour, size, amount, lifetime and speed, optionally add a light...
+- manual/tools/5-9_SimpleParticle/07_SavingWhatThePaneAdds - Saving checks the result, writes it to a temporary file, reads it back, then swaps it in and keeps the previous file as .pfxgen...

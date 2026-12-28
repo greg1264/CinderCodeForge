@@ -1,0 +1,12 @@
+# Index: manual/built-in/7-11_CwithCryMonoBridge
+- manual/built-in/7-11_CwithCryMonoBridge/00_Overview - C# components, and calls between C# and Game.dll, through the engine's CryMonoBridge plugin.
+- manual/built-in/7-11_CwithCryMonoBridge/01_CWithCryMonoBridgeInDetailHowThePiecesFit - CryMonoBridge is the engine's C# plugin, in the CryManaged part of the engine source.
+- manual/built-in/7-11_CwithCryMonoBridge/02_Part1Step1WhereCCodeGoes - Put your .cs files anywhere inside the project's Assets folder.
+- manual/built-in/7-11_CwithCryMonoBridge/03_Part1Step2YourFirstCComponent - A C# component is a class that inherits EntityComponent.
+- manual/built-in/7-11_CwithCryMonoBridge/04_Part1Step3CallingTheEngineFromC - The API comes in levels.
+- manual/built-in/7-11_CwithCryMonoBridge/05_ExposingCToSchematyc - C# components appear in Schematyc next to the C++ ones.
+- manual/built-in/7-11_CwithCryMonoBridge/06_Part2GameDllAndCTogether - Part 2: Game.dll and C# together: Option, A. Console commands, B. Internal calls, C. Callback
+- manual/built-in/7-11_CwithCryMonoBridge/07_OptionAConsoleCommandsEasiest - Each side registers a console command, and the other side runs it by name.
+- manual/built-in/7-11_CwithCryMonoBridge/08_OptionBCCallsYourCFunctionsInternalCalls - This is the mechanism the bridge itself uses for Entity, Console and Audio (NativeToManagedInterfaces/).
+- manual/built-in/7-11_CwithCryMonoBridge/09_OptionCCCallsBackIntoCCallback - This builds on Option B.
+- manual/built-in/7-11_CwithCryMonoBridge/10_Gotchas - Most bridge problems come from Mono not running, from timing, or from a C# delegate that has been freed.

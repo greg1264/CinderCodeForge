@@ -1,0 +1,1 @@
+1.27 Screen Kiosk: video and menus on a mesh: Screen Kiosk: plays a video or shows a Simple UI menu on a mesh in the world, and can light the room with the screen's colour.

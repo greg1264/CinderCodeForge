@@ -1,0 +1,11 @@
+# Index: manual/node-reference/6-2_Playerandcamera
+- manual/node-reference/6-2_Playerandcamera/00_Overview - Mouse look, the camera, movement keys, the screen raycast, character choice and skill points.
+- manual/node-reference/6-2_Playerandcamera/01_PlayerAndCameraInDetail - One heading per component, with its C++ class and header.
+- manual/node-reference/6-2_Playerandcamera/02_PlayerMouseYaw - C++: CPlayerMouseYawComponent, in GameTokenSchematyc/GameTokenSchematyc.h.
+- manual/node-reference/6-2_Playerandcamera/03_LocalCameraPitch - C++: CLocalCameraPitchComponent, in GameTokenSchematyc/GameTokenSchematyc.h.
+- manual/node-reference/6-2_Playerandcamera/04_MoveDirectionQueue - C++: CMoveDirectionQueueComponent, in Components/MoveDirectionQueue.h.
+- manual/node-reference/6-2_Playerandcamera/05_ScreenRaycast - C++: CScreenRaycastComponent, in GameTokenSchematyc/GameTokenSchematyc.h.
+- manual/node-reference/6-2_Playerandcamera/06_CharacterSelect - C++: CCharacterSelectComponent, in Components/CharacterSelect.h.
+- manual/node-reference/6-2_Playerandcamera/07_SkillPoints - C++: CSkillPointsComponent, in Components/SkillPoints.h.
+- manual/node-reference/6-2_Playerandcamera/08_PlayerAndCameraNewerNodesAimZoom - Nodes added since this chapter was written.
+- manual/node-reference/6-2_Playerandcamera/09_ScreenRaycastClimber - From C++: CAimZoomComponent (Components/AimZoom.h), CPlayerMouseYawComponent and CScreenRaycastComponent (GameTokenSchematyc.h)...

@@ -1,0 +1,1 @@
+1.19 Voice chat: Players talk to each other: the mic, Opus packets, voices in 3D at a character, and a built-in UDP connection. All from global nodes in the

@@ -1,0 +1,1 @@
+2.7 The Atlas Editor: Name the pictures in an atlas image so menus and the HUD can use them.

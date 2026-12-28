@@ -1,0 +1,11 @@
+# Index: manual/character/1-17_Climbing
+- manual/character/1-17_Climbing/00_Overview - Hang from ledges, pull up and climb ladders: by itself, from a graph, or from code.
+- manual/character/1-17_Climbing/01_ClimbingInDetail - Two components do the climbing.
+- manual/character/1-17_Climbing/02_ThreeWaysToDriveIt - All three work at the same time, so use as many as you like.
+- manual/character/1-17_Climbing/03_SettingUpAClimbPoint - Make an entity for the ledge or ladder, add a Mesh if it needs something to see, and add Climb Point from the Game group.
+- manual/character/1-17_Climbing/04_LaddersClimbingOverOntoARoof - The feet run from Hang Offset Z at the top down to Height below the origin.
+- manual/character/1-17_Climbing/05_TheClimber - Add it to the player entity.
+- manual/character/1-17_Climbing/06_ByItselfTheKeys - With Keyboard Input on, these work as soon as a climb starts.
+- manual/character/1-17_Climbing/07_ByGraph - Wire only what you need.
+- manual/character/1-17_Climbing/08_WhenItGoesWrong - When it goes wrong: Symptom, Never grabs, Grabs as soon as I walk up, Shimmying stops early, Falls through the roof after pulli...
+- manual/character/1-17_Climbing/09_FromCode - How to use them is in chapter 3.25, and every node and signal with its full C++ call in 6.11.

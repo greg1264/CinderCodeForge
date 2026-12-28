@@ -1,0 +1,12 @@
+# Index: manual/node-reference
+- manual/node-reference/6-10_Interactiveobjects/ (5 files) - 6.10 Interactive objects: Interactive Models, the Screen Raycast nodes for what was hit, and Remove Interactive Object.
+- manual/node-reference/6-11_Climbing/ (5 files) - 6.11 Climbing: Climb Point and Climber: every node and signal, with the C++ that runs it.
+- manual/node-reference/6-1_Globalnodes/ (20 files) - 6.1 Global nodes: The 129 nodes that need no component, in 21 groups, and the C++ call for each.
+- manual/node-reference/6-2_Playerandcamera/ (10 files) - 6.2 Player and camera: Mouse look, the camera, movement keys, the screen raycast, character choice and skill points.
+- manual/node-reference/6-3_Animation/ (6 files) - 6.3 Animation: Movement and one-shot animations, Animation Sets, and knowing when an animation ends.
+- manual/node-reference/6-4_Abilitiesandweapons/ (9 files) - 6.4 Abilities and weapons: Player Abilities, weapons held by a character, projectiles and timed particles.
+- manual/node-reference/6-5_AIandteams/ (12 files) - 6.5 AI and teams: The Basic AI brain, navigator, action controller and weapon, Gameplay Team and AI Spawn Zone.
+- manual/node-reference/6-6_Vehicles/ (6 files) - 6.6 Vehicles: Vehicle Driver and Plane Driver, with every tuning value a graph can change.
+- manual/node-reference/6-7_HUDmenusandsound/ (9 files) - 6.7 HUD, menus and sound: Simple HUD, Simple UI Menu, the older Simple UI Button, and Simple Audio.
+- manual/node-reference/6-8_Doorsrangeandtypes/ (7 files) - 6.8 Doors, range and types: Doors, In Range, Entity Type, saved entity state, token listening and level events.
+- manual/node-reference/6-9_Logicgatesandsignals/ (10 files) - 6.9 Logic, gates and signals: Flow Graph-style logic: gates, Once, sequences, Any, Reverse Branch, delays and receivers.

@@ -1,0 +1,64 @@
+# Words for the same thing, one line each, separated by commas. The knowledge search looks for all of them when one is asked for.
+elevator, lift, moving platform, platform, floor, move between
+door, gate, hatch, drawer, sliding, hinge, open close
+rotate, turn, spin, rotation, swing, angle
+move, travel, slide, movement
+enemy, ai, monster, zombie, npc, hostile, target
+bullet, projectile, shoot, shot, gun, weapon
+pickup, collect, item, coin, remove entity
+trap, trigger, zone, area, proximity, inside, enter leave
+teleport, respawn, reset position, warp
+explosion, blast, impulse, knockback, radius
+jump pad, launch pad, bounce pad, impulse
+car, vehicle, kart, truck, boat, plane, helicopter, drive
+delay, timer, wait, countdown, cooldown, seconds
+see, sight, visible, line of sight, detect, notice
+look at, crosshair, aim, camera ray
+key, button, keyboard, gamepad, controller, input
+smoke, particle, effect, emitter
+save, store, persist, xml, token
+spawn, spawner, create entity, instantiate, wave
+follow, chase, camera follow
+player, local player, character, client
+sound, audio, music, voice
+menu, hud, ui, screen
+dropdown, combo box, list, enum, choice
+pin, input pin, output pin, node pin, bindinput
+crash, access violation, null pointer, nullptr
+memory, leak, out of memory
+floating, bob, bobbing, hover, up and down, move between
+load level, map, change level
+health, hp, hit points
+die, death, dead, kill
+damage, hurt
+ammo, magazine, clip, reload, bullets
+fire rate, automatic, burst, trigger, cooldown
+headshot, head, critical hit
+team, friendly fire, faction, hostile, ally
+navigation, navmesh, pathfinding, path, walk to, navigate
+turn towards, face, look at, yaw
+hide, invisible, disappear, show again, visible
+parent, child, attach, detach, carry
+collision, hit, impact, bump, contact
+joint, constraint, hinge, rope, tie
+slow motion, time scale, pause, freeze
+flow graph, flowgraph, flow node, fg node
+decal, bullet hole, sticker, blood
+zoom, scope, fov, field of view
+gamepad, stick, thumbstick, dead zone
+night, day, sun, time of day, clock
+server, backend, api, endpoint, web service
+login, sign in, password, session, pin
+upload, send file, big file
+android, phone, tablet, kotlin
+web page, javascript, browser, html
+json, parse, deserialize
+sync, merge, two devices, offline
+slow, performance, frame rate, lag, freeze
+duplicate, twice, double, created two
+cmake, cmakelists, configure, generate
+qt, widget, dialog, editor plugin, tool window
+lua, script
+zip, pack, archive, extract
+text on screen, label, draw text, hud text
+crosshair, reticle, aim point

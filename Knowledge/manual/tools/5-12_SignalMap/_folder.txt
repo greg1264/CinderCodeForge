@@ -1,0 +1,1 @@
+5.12 Signal Map: Every signal by name: who sends it, who hears it, and what looks wrong.

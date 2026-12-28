@@ -1,0 +1,15 @@
+# Index: manual/character/1-6_Animation
+- manual/character/1-6_Animation/00_Overview - Play walking, running and one-off moves like a sword swing.
+- manual/character/1-6_Animation/01_AnimationInDetailAnimatedMeshAndAnimationQueue - Movement animation is driven from the update graph, IPlayerMovement.
+- manual/character/1-6_Animation/02_WhyNotAnimatedMeshPlayAnimationProperties - Animated Mesh's Play Animation starts a fresh copy every time it runs, even when that animation is already playing.
+- manual/character/1-6_Animation/03_Nodes - Nodes: Node, Play Base Animation, Queue Action Animation, Clear Action Queue, Is Action Playing, Signal, Action Started
+- manual/character/1-6_Animation/04_LoopedEvenWhenItRunsEveryFrame - Calling Play Base Animation every frame does not keep an animation going.
+- manual/character/1-6_Animation/05_AnimationsThatHaveToFinish - A looped walk can be swapped at any time, but a sword swing cannot: the graph needs to know when it is over.
+- manual/character/1-6_Animation/06_WhenAnAnimationWillNotStart - Animation Queue warns when the Animated Mesh refuses to start an animation: It warns once per file, not every frame, and N says...
+- manual/character/1-6_Animation/07_AnimationSetsOnePerWeapon - Play Base Animation needs a node for every clip, and with four weapons that is a node for every weapon in every direction.
+- manual/character/1-6_Animation/08_ClipsFoundByName - A set does not need its slots filled in.
+- manual/character/1-6_Animation/09_Properties - Properties: Property, Set Names, Animation Folder, Group, One Shot Names, Auto Run Speed, Slot 1 to Slot 20
+- manual/character/1-6_Animation/10_WiringItUp - The Switch on the direction is still needed for movement, to call the right Set Velocity.
+- manual/character/1-6_Animation/11_Nodes - Nodes: Node (Animation Queue), Use Animation Set, Play From Set, Set Running
+- manual/character/1-6_Animation/12_AttacksOnAKey - Name the action after the clip.
+- manual/character/1-6_Animation/13_WhenPlayFromSetFindsNothing - A clip also has to be in the character's animation list, the .chrparams next to its .chr.

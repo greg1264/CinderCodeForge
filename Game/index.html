@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Broken Build</title>
+<meta name="claude:search" content="Broken Build is a 3D side-scrolling puzzle platformer that teaches the syntax of C++, C# or Lua. The player runs, jumps, climbs and fights through a crashed forge, and types the missing or broken line of code at 32 terminals to repair movement, doors, ladders, a pistol, a raycast scanner and simple enemy AI. Easy mode shows the line to type, hard mode shows only the goal and compiler errors.">
+<!-- CinderCode Forge - Copyright (C) 2026 Gform
+     SPDX-License-Identifier: GPL-3.0-or-later. Additional terms (keep the credit, mark changes): see NOTICE.md -->
+<link rel="stylesheet" href="game.css">
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="hud" hidden>
+  <div id="task"><b id="num"></b><div><h2 id="ttl"></h2><p id="todo"></p></div></div>
+  <div id="bosshp" hidden><span>Core guardian</span><i><b></b></i></div>
+  <div id="body"><div id="hp" hidden><i></i><span></span></div><div id="ammo" hidden></div></div>
+  <div id="keys"></div>
+  <div id="prompt" hidden></div>
+</div>
+<div id="note" role="status"></div>
+<div id="zone"></div>
+<div id="flash"></div>
+
+<section id="panel" hidden aria-label="Code">
+  <header><span id="tab"></span><button id="shut" title="Back to the game (Esc)">Esc</button></header>
+  <p id="goal"></p>
+  <div id="code" spellcheck="false"></div>
+  <div id="use"></div>
+  <div id="out" role="log"></div>
+  <footer><p id="teach"></p><div><button id="hint" hidden>Show me the line</button><button id="build" class="main">Build <kbd>Enter</kbd></button></div></footer>
+</section>
+
+<section id="menu">
+  <div class="col">
+    <h1>Broken<br>Build</h1>
+    <p id="lead">The forge crashed and every machine in it lost a line of code. Run, find the terminals, type the fix, then use what you fixed.</p>
+    <div id="langs" role="group" aria-label="Language"></div>
+    <div id="modes">
+      <button id="go" class="main" hidden></button>
+      <button id="easy"><b>Easy</b><span>Shows you what to type</span></button>
+      <button id="hard"><b>Hard</b><span>Goal and compiler errors only</span></button>
+    </div>
+    <nav><button id="picker">Objectives</button><button id="gfx"></button><button id="snd"></button></nav>
+  </div>
+  <div id="pick" hidden></div>
+</section>
+
+<section id="end" hidden>
+  <div class="col"><h1 id="endttl"></h1><p id="endline"></p><dl id="stats"></dl><div id="endbtn"><button id="again" class="main"></button><button id="home">Menu</button></div></div>
+</section>
+
+<script src="three.bundle.js"></script>
+<script src="cpp.js"></script>
+<script src="objectives.js"></script>
+<script src="csharp.js"></script>
+<script src="objectives-cs.js"></script>
+<script src="lua.js"></script>
+<script src="objectives-lua.js"></script>
+<script src="view.js"></script>
+<script src="play.js"></script>
+<script src="levels.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

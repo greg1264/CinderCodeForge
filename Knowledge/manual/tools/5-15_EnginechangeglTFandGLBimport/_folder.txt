@@ -1,0 +1,1 @@
+5.15 Engine change: glTF and GLB import: Batch Mesh Import and Batch Animation Import take .glb and .gltf files too: Mesh2Motion animals, Khronos samples, Blender exports. No Blende

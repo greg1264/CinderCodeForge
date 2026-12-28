@@ -1,0 +1,1 @@
+7.11 C# with CryMonoBridge: C# components, and calls between C# and Game.dll, through the engine's CryMonoBridge plugin.

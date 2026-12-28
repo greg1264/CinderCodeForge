@@ -1,0 +1,1 @@
+2.14 Starting the game on a menu: The game exe can open straight onto your start menu with no level loaded, or load a menu level as before. You pick which in SimpleUI; there

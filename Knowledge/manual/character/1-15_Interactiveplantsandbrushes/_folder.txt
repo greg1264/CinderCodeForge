@@ -1,0 +1,1 @@
+1.15 Interactive plants and brushes: Use a plant or a brush like a door: it reaches the raycast with an Entity Id and a Type.

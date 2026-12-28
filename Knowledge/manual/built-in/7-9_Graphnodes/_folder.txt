@@ -1,0 +1,1 @@
+7.9 Graph nodes: Every node that comes with Schematyc itself: Branch, Switch, Sequence, loops, arrays, signals and the rest.

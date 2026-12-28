@@ -1,0 +1,11 @@
+# Index: manual/character/1-27_ScreenKioskvideoandmenusonamesh
+- manual/character/1-27_ScreenKioskvideoandmenusonamesh/00_Overview - Screen Kiosk: plays a video or shows a Simple UI menu on a mesh in the world, and can light the room with the screen's colour.
+- manual/character/1-27_ScreenKioskvideoandmenusonamesh/01_ScreenKioskInDetail - Video: MPEG-1 (.mpg) files, played only in game mode.
+- manual/character/1-27_ScreenKioskvideoandmenusonamesh/02_HowTheScreenLightWorks - - A projector light in the kiosk's own entity slot, in front of the screen, aimed out of it.
+- manual/character/1-27_ScreenKioskvideoandmenusonamesh/03_Nodes - Nodes: Node and pins, **Play / Pause / Stop / Restart**, Set Video, Set Volume, Is Playing, **Set Source** ['m', 'Source'], Is ...
+- manual/character/1-27_ScreenKioskvideoandmenusonamesh/04_EngineChangeMenuTextOnTheScreen - Text on a menu screen needs one renderer file: RenderDll/XRenderD3D9/D3DRenderAuxGeom.cpp (Engine_KioskText1).
+- manual/character/1-27_ScreenKioskvideoandmenusonamesh/05_ScreenKioskCameraMode - The screen shows a live view from another entity: a security camera, a picture-in-picture of the player, a view of the car park...
+- manual/character/1-27_ScreenKioskvideoandmenusonamesh/06_ScreenKioskCameraModeInDetail - The kiosk asks the renderer for a picture from Camera Entity's position and direction.
+- manual/character/1-27_ScreenKioskvideoandmenusonamesh/07_FullViewOrCheapView - It switches live: no restart needed.
+- manual/character/1-27_ScreenKioskvideoandmenusonamesh/08_NodeAndC - From C++: CScreenKioskComponent has Set / Get for every camera setting and GetCameraTextureId(), the picture's texture id.
+- manual/character/1-27_ScreenKioskvideoandmenusonamesh/09_KnownLimits - - Shadows in the camera picture reach only as far as the dynamic shadow cascades.

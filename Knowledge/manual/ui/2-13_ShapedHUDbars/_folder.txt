@@ -1,0 +1,1 @@
+2.13 Shaped HUD bars: A bar can be any shape: a heart, a body, a curved strip. Two sprites make it: a track for the empty part, and a fill that is cut at the valu

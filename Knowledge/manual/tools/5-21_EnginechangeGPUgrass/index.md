@@ -1,0 +1,6 @@
+# Index: manual/tools/5-21_EnginechangeGPUgrass
+- manual/tools/5-21_EnginechangeGPUgrass/00_Overview - Grass the graphics card culls and draws by itself: a couple of draw calls for a whole field instead of thousands. Switched with...
+- manual/tools/5-21_EnginechangeGPUgrass/01_EngineChangeGPUGrassInDetail - Auto Merged vegetation, painted and from terrain layers, is collected per type and uploaded only when it changes.
+- manual/tools/5-21_EnginechangeGPUgrass/02_VegetationSettingsThatMatter - The poly counter shows about half: grass drawn by the GPU never reaches the CPU counter.
+- manual/tools/5-21_EnginechangeGPUgrass/03_LimitsV1 - - DX11 only. - No grass shadows, no bending when walked through (wind works), no terrain colour blending.
+- manual/tools/5-21_EnginechangeGPUgrass/04_EngineFiles - Build: new files, so CMake (Configure, Generate) on the engine solutions folder, then build the whole engine solution (a CryCom...

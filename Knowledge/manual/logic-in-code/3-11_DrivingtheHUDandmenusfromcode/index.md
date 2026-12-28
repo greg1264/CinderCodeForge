@@ -1,0 +1,12 @@
+# Index: manual/logic-in-code/3-11_DrivingtheHUDandmenusfromcode
+- manual/logic-in-code/3-11_DrivingtheHUDandmenusfromcode/00_Overview - Do anything a graph does to the HUD or a menu, from C++.
+- manual/logic-in-code/3-11_DrivingtheHUDandmenusfromcode/01_DrivingTheHUDAndMenusFromCodeInDetail - Every node in Section 2 is a public method on CSimpleHUDComponent or CSimpleUIMenuComponent.
+- manual/logic-in-code/3-11_DrivingtheHUDandmenusfromcode/02_GettingHoldOfTheComponent - On the same entity it is one call.
+- manual/logic-in-code/3-11_DrivingtheHUDandmenusfromcode/03_TheHUDInCode - Slots, values and visibility work exactly as chapter 2.4 describes; these are the same six slots a graph writes to.
+- manual/logic-in-code/3-11_DrivingtheHUDandmenusfromcode/04_BuildingAHUDWithNoLayoutFile - SimpleUI is the comfortable way, but a bar can be set up entirely in code.
+- manual/logic-in-code/3-11_DrivingtheHUDandmenusfromcode/05_TheMenuInCode - Each returns false when nothing has that name, which is the Found output on the node.
+- manual/logic-in-code/3-11_DrivingtheHUDandmenusfromcode/06_LabelTextButtonTextAndFields - The four text setters look interchangeable and are not.
+- manual/logic-in-code/3-11_DrivingtheHUDandmenusfromcode/07_SignalsTheMenuSends - Each signal is a struct in SimpleUIMenu.h, reflected the same way as chapter 3.6:
+- manual/logic-in-code/3-11_DrivingtheHUDandmenusfromcode/08_SentOnTheNextUpdateNeverOnTheSpot - The menu does not call ProcessSignal from where the click happens.
+- manual/logic-in-code/3-11_DrivingtheHUDandmenusfromcode/09_ReactingToAButtonWithoutAGraph - The menu sends Menu Button Clicked as a Schematyc signal, so a component cannot simply subscribe to it.
+- manual/logic-in-code/3-11_DrivingtheHUDandmenusfromcode/10_HowTheTwoComponentsAlreadyTalkToEachOther - Hide HUD While Open is worth studying, because the obvious version of it would be wrong.

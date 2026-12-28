@@ -1,0 +1,1 @@
+6.1 Global nodes: The 129 nodes that need no component, in 21 groups, and the C++ call for each.

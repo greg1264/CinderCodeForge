@@ -1,0 +1,13 @@
+# Index: manual/logic-in-code/3-24_AIenemiesandteamsfromcode
+- manual/logic-in-code/3-24_AIenemiesandteamsfromcode/00_Overview - The same AIs in C++: sides, spawn zones, one AI's brain, its signals and settings, and the death switch.
+- manual/logic-in-code/3-24_AIenemiesandteamsfromcode/01_AIEnemiesAndTeamsFromCodeInDetail - Every graph piece of chapter 1.16 has a C++ call.
+- manual/logic-in-code/3-24_AIenemiesandteamsfromcode/02_CodeOnlyNoNode - These are public, so C++ can call them, but no node runs them.
+- manual/logic-in-code/3-24_AIenemiesandteamsfromcode/03_SwitchingSides - Set Entity Team works on any entity, and that entity's graph and any C++ listener still get Gameplay Team Changed.
+- manual/logic-in-code/3-24_AIenemiesandteamsfromcode/04_AZoneFromCode - Find the zone's entity and get its component.
+- manual/logic-in-code/3-24_AIenemiesandteamsfromcode/05_OneAIsBrain - Get the brain from the AI's entity.
+- manual/logic-in-code/3-24_AIenemiesandteamsfromcode/06_SightAndWanderSettingsInPlay - Each of these has a Set and a Get node, and the same pair in C++.
+- manual/logic-in-code/3-24_AIenemiesandteamsfromcode/07_SwitchingAnAIOff - There is no single kill call: the graph that counts health decides when.
+- manual/logic-in-code/3-24_AIenemiesandteamsfromcode/08_HitsWithNoGun - The listener does the team check, so code can land a hit from anything: a melee swing, a trap, an explosion.
+- manual/logic-in-code/3-24_AIenemiesandteamsfromcode/09_HearingTheAIInCode - Every AI signal a graph gets, C++ can hear too: the graph first, then each listener, with the same values its pins carry.
+- manual/logic-in-code/3-24_AIenemiesandteamsfromcode/10_WhenThePlayerDiesNoSetYet - False back means there is no action map with that name; the console warns once per name.
+- manual/logic-in-code/3-24_AIenemiesandteamsfromcode/11_WhatHappensUnderneath - What happens underneath: Part, Sides, Zone teams, Spawning, First search, Sight, Its gun

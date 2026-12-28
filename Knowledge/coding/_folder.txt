@@ -1,0 +1,1 @@
+C++, C#, servers, Android, web, Qt, CMake and Lua: rules and usual mistakes

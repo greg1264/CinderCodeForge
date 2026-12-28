@@ -1,0 +1,1 @@
+1.6 Animation: Play walking, running and one-off moves like a sword swing.

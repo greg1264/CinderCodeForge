@@ -1,0 +1,47 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <Version>2.5.6</Version>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>CppSnippetPad</RootNamespace>
+    <AssemblyName>CinderCodeForge</AssemblyName>
+    <Copyright>Copyright (C) 2026 Gform. GPL-3.0-or-later, see NOTICE.md.</Copyright>
+    <ApplicationIcon>CinderCodeForge.ico</ApplicationIcon>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <!-- the AI engine is 64-bit only -->
+    <PlatformTarget>x64</PlatformTarget>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Scintilla = the same editor component Notepad++ is built on -->
+    <PackageReference Include="Scintilla5.NET" Version="5.*" />
+    <!-- Visual Studio-style docking: drag panels to snap left/right/up/down/center, editor tabs. Keep both versions the SAME. -->
+    <PackageReference Include="DockPanelSuite" Version="3.1.1" />
+    <PackageReference Include="DockPanelSuite.ThemeVS2015" Version="3.1.1" />
+    <!-- local AI: LLamaSharp + Vulkan GPU backend (works on AMD cards). Keep both versions the SAME. -->
+    <PackageReference Include="LLamaSharp" Version="0.30.0" />
+    <PackageReference Include="LLamaSharp.Backend.Vulkan.Windows" Version="0.30.0" />
+    <!-- WebView2 (Edge, comes with Windows 10/11): draws the agent's Mermaid diagrams in the Diagram window -->
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.*" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- starter code library: copied next to the .exe, then into your library folder with AI > Code library -->
+    <None Update="Library\**\*.md" CopyToOutputDirectory="PreserveNewest" />
+    <!-- Webster's dictionary (define words, word meanings for the AI): copied next to the .exe -->
+    <None Update="Dictionary\**\*" CopyToOutputDirectory="PreserveNewest" />
+    <!-- knowledge base for the AI: copied next to the .exe, so a released build has it too -->
+    <None Update="Knowledge\**\*" CopyToOutputDirectory="PreserveNewest" />
+    <!-- license files: Help > About shows them -->
+    <None Update="LICENSE;NOTICE.md;THIRD-PARTY-NOTICES.md" CopyToOutputDirectory="PreserveNewest" />
+    <!-- mermaid.js 11.17.2 (MIT, see LICENSE-mermaid.txt): draws flowcharts / state / sequence diagrams offline -->
+    <None Update="Mermaid\**\*" CopyToOutputDirectory="PreserveNewest" />
+    <!-- "Broken Build", the 3D game (Code Puzzles menu); three.bundle.js = three.js r188 (MIT, see LICENSE-three.txt) -->
+    <None Update="Game\**\*" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

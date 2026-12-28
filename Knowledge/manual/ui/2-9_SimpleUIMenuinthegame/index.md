@@ -1,0 +1,13 @@
+# Index: manual/ui/2-9_SimpleUIMenuinthegame
+- manual/ui/2-9_SimpleUIMenuinthegame/00_Overview - Show your menu in game, and react to its buttons.
+- manual/ui/2-9_SimpleUIMenuinthegame/01_SimpleUIMenuInTheGameInDetailSettingItUp - Simple UI Menu (Sandbox category UI Utilities) draws a layout from the Menu Editor using its own atlas.
+- manual/ui/2-9_SimpleUIMenuinthegame/02_Properties - Properties: Property, Layout File, Textures/UI/menu.menu.xml, Atlas File, Textures/UI/ui_atlas.xml, Toggle Key, tab
+- manual/ui/2-9_SimpleUIMenuinthegame/03_Keys - In Sandbox, Esc also leaves game mode.
+- manual/ui/2-9_SimpleUIMenuinthegame/04_NodesAndSignals - Nodes and signals: Node, Show Menu / Hide Menu / Toggle Menu, Is Menu Open, Go To Menu Page, Set Menu Button Text, Set Menu Lab...
+- manual/ui/2-9_SimpleUIMenuinthegame/05_DoingSomethingCustomFromAButtonChangingALabelWhileTheGameRun - Give the button action none and a clear Name.
+- manual/ui/2-9_SimpleUIMenuinthegame/06_TypingBoxes - A field is a box the player types into: a character name, a save name.
+- manual/ui/2-9_SimpleUIMenuinthegame/07_TheLayoutFile - The Menu Editor writes this for you.
+- manual/ui/2-9_SimpleUIMenuinthegame/08_ChangingPicturesWhileTheGameRuns - A panel or button normally shows the sprite set in the layout.
+- manual/ui/2-9_SimpleUIMenuinthegame/09_SimpleUIMenuNewerProperties - The look behind the menu, the grid, split-screen halves, and swapping the layout from a graph.
+- manual/ui/2-9_SimpleUIMenuinthegame/10_ScreenHalfSwappingTheLayoutFromAGraph - - Auto (Owner's Half): a menu on Local Player 2's entity (or anything attached to it) uses the right half, one on Local Player'...
+- manual/ui/2-9_SimpleUIMenuinthegame/11_SimpleUIMenuInGameAndItsProperties - Simple UI Menu: in game and its properties: Property, **Layout File**, **Atlas File**, **Toggle Key**, **Open On Start**, **Key...

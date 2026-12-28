@@ -1,0 +1,1 @@
+signals to graphs and C++: queueing, values, by name, state machines

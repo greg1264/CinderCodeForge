@@ -1,0 +1,14 @@
+# Index: manual/tools/5-16_SimpleNodes
+- manual/tools/5-16_SimpleNodes/00_Overview - Make a Schematyc node, and its Flow Graph twin, by picking pins and a Logic: no C++ to type. Flow nodes with many In and Out pi...
+- manual/tools/5-16_SimpleNodes/01_SimpleNodesInDetail - The pane shows the node as it will look on the left and its properties on the right.
+- manual/tools/5-16_SimpleNodes/02_Toolbar - Toolbar: Button, **New**, **From template...**, **Open...**, **Generate...**, Write files, **Save as new...**
+- manual/tools/5-16_SimpleNodes/03_NodeTypes - Node types: Type, **Action**, **Branch**, **Calculate**, **Timer**, **Flow**
+- manual/tools/5-16_SimpleNodes/04_SimpleNodesNodesWithALogicNode - Action, Branch and Calculate nodes run a Logic: a ready piece of C++ picked from a list.
+- manual/tools/5-16_SimpleNodes/05_LogicAndPins - Logic and pins: Field, **Category, Logic**, **<slot> from**, **<slot> goes to**, **Decide with (Bool)**, **Make pins from Logic...
+- manual/tools/5-16_SimpleNodes/06_SimpleNodesFlowNodesAndTemplates - A flow node works like a Flow Graph node: several In pins, several Out pins, and it remembers things for each entity.
+- manual/tools/5-16_SimpleNodes/07_Templates - Templates: Template, **Any**, **Any (data only)**, **Is Editor**, **Sequentializer**, **Gate**, **Once**
+- manual/tools/5-16_SimpleNodes/08_SimpleNodesTheFlowNodePanel - Simple Nodes: the flow node panel: Section, **Input pins, Output pins**, **Copies**, **Settings**, **Remembered values**, **Cod...
+- manual/tools/5-16_SimpleNodes/09_NamesInTheCode - The Any template's whole Code, for a String Any: // Any In: pass that In's Text on (the most recent one wins).
+- manual/tools/5-16_SimpleNodes/10_WhatGenerateWrites516SimpleNodesHandWrittenNodes - Open... also takes any component .cpp, e.g.
+- manual/tools/5-16_SimpleNodes/11_WhenItGoesWrong - When it goes wrong: Symptom, Generate is greyed, Build fails: a file can't be overwritten, The new node isn't in the menu, Node...
+- manual/tools/5-16_SimpleNodes/12_SimpleNodesErrorsUnderTheCanvas - Generate stays greyed until the error list is empty.

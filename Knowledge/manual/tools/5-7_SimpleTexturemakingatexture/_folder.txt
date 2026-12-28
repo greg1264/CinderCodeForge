@@ -1,0 +1,1 @@
+5.7 Simple Texture: making a texture: Make a CRYENGINE-ready texture set from a photo or noise, inside Sandbox.

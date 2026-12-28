@@ -1,0 +1,1 @@
+2.10 Minimap and world map: A round minimap on the HUD, a big map in the menu, and a blip on anything you choose.

@@ -1,0 +1,24 @@
+# Index: cryengine
+- cryengine/ai/ (12 files) - choosing, spotting and chasing targets, walking, turning, squads
+- cryengine/animation/ (7 files) - playing clips, knowing when they end, new characters
+- cryengine/camera/ (5 files) - follow cameras and view angles
+- cryengine/components/ (10 files) - what a component is made of: class, properties, nodes, editor or game, uber files
+- cryengine/data/ (7 files) - game tokens, files, console variables
+- cryengine/debug/ (2 files) - debug lines and log messages
+- cryengine/effects/ (7 files) - particles, materials, textures
+- cryengine/entities/ (17 files) - spawning, removing, finding and keeping entities
+- cryengine/flowgraph/ (6 files) - writing flow graph nodes in C++
+- cryengine/input/ (7 files) - keys, gamepad, stuck keys, double presses
+- cryengine/lifecycle/ (4 files) - start and end of play, undoing changes, shutdown
+- cryengine/lua/ (1 file) - entity scripts in Lua
+- cryengine/math/ (10 files) - vectors, angles, rotations, matrices, boxes, random numbers, smoothing
+- cryengine/movement/ (6 files) - moving, turning, platforms, attaching, positions
+- cryengine/physics/ (24 files) - rays, triggers, ground, impulses, speed, mass, joints, collision, ragdoll
+- cryengine/plugins/ (6 files) - Sandbox editor plugins and their CMake
+- cryengine/schematyc/ (9 files) - GUIDs, pin IDs, signals and functions
+- cryengine/signals/ (7 files) - signals to graphs and C++: queueing, values, by name, state machines
+- cryengine/system/ (7 files) - level and system events, log, console, clocks, files, pause, strings
+- cryengine/timing/ (2 files) - delays and checks that need not run every frame
+- cryengine/ui/ (7 files) - text on the screen, HUD values, mouse cursor, menus, screen sizes
+- cryengine/weapons/ (10 files) - guns, projectiles, ammo, aiming, hits, teams, health
+- cryengine/world/ (2 files) - time of day, water

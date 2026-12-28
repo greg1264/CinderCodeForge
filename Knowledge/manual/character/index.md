@@ -1,0 +1,28 @@
+# Index: manual/character
+- manual/character/1-13_Doors/ (7 files) - 1.13 Doors: A hinged or sliding door, set up in properties and opened by the use key.
+- manual/character/1-14_CharacterSelect/ (13 files) - 1.14 Character Select: One player entity that can be different characters, picked on the New Game menu.
+- manual/character/1-15_Interactiveplantsandbrushes/ (8 files) - 1.15 Interactive plants and brushes: Use a plant or a brush like a door: it reaches the raycast with an Entity Id and a Type.
+- manual/character/1-16_AIenemiesandteams/ (10 files) - 1.16 AI enemies and teams: Put AIs on a side, spawn them from zones, and let them see, wander, call for help and shoot.
+- manual/character/1-17_Climbing/ (10 files) - 1.17 Climbing: Hang from ledges, pull up and climb ladders: by itself, from a graph, or from code.
+- manual/character/1-18_Gamepadandkeyboardinonegraph/ (10 files) - 1.18 Gamepad and keyboard in one graph: Bind a pad button to the same action name as a key, so one graph plays with either. The sticks look, climb and work the menus by themselves.
+- manual/character/1-19_Voicechat/ (8 files) - 1.19 Voice chat: Players talk to each other: the mic, Opus packets, voices in 3D at a character, and a built-in UDP connection. All from global nodes in the
+- manual/character/1-1_Theplayerentity/ (4 files) - 1.1 The player entity: Know what is on the player, and how any graph finds it.
+- manual/character/1-20_ProximityTrigger/ (5 files) - 1.20 Proximity Trigger: A box or sphere that sends a signal when something walks in or out. The Flow Graph proximity trigger as one component. A door can listen wit
+- manual/character/1-21_AIthatcommitsUtilityandRetreat/ (6 files) - 1.21 AI that commits: Utility and Retreat: Stops AI flipping between actions, and lets an AI pick Attack, Chase, Retreat or Hold by score: distance, health, ammo and allies.
+- manual/character/1-22_AnimalstheAnimalBrain/ (7 files) - 1.22 Animals: the Animal Brain: Deer that graze and bolt, boars that charge, wolves that hunt in packs. One component drives the Navigator, the Action Controller and the an
+- manual/character/1-23_Flyingahelicopter/ (5 files) - 1.23 Flying a helicopter: Heli Driver: a helicopter from 0 (bare sim) to 1 (arcade), with its own keys, chase camera and spinning rotors.
+- manual/character/1-25_MudZone/ (5 files) - 1.25 Mud Zone: Mud Zone: a box of mud. Feet and wheels sink, things slow down, footprints and tire ruts appear and busy ground turns rutted, then churned.
+- manual/character/1-27_ScreenKioskvideoandmenusonamesh/ (10 files) - 1.27 Screen Kiosk: video and menus on a mesh: Screen Kiosk: plays a video or shows a Simple UI menu on a mesh in the world, and can light the room with the screen's colour.
+- manual/character/1-4_Moving/ (4 files) - 1.4 Moving: Make held keys move the player, the way he is facing.
+- manual/character/1-6_Animation/ (14 files) - 1.6 Animation: Play walking, running and one-off moves like a sword swing.
+- manual/character/1-8_Abilitiesandstamina/ (7 files) - 1.8 Abilities and stamina: Abilities on keys, with mana and cooldowns, and a stamina bar.
+- manual/character/1-9_Sound/ (5 files) - 1.9 Sound: Play a sound from a graph by typing its name.
+- manual/character/1-10_MuzzleflashTimedParticle - A muzzle flash, or any short effect, from one node.
+- manual/character/1-11_InRange - One component instead of a raycast-and-distance chain of nodes.
+- manual/character/1-12_Vehiclesfromanygraph - Get in, get out and ask about a car or a plane from any graph.
+- manual/character/1-24_Playerspawnpoint - Player Spawn Point: puts the player on a marker when the game starts, or moves him there from any graph. It never spawns a new ...
+- manual/character/1-26_TimeofDay - Time of Day: the level's clock in Schematyc. Hour, speed and pause, day and night signals, and presets that blend into each other.
+- manual/character/1-2_Keysandactions - Register a key so the graph hears it.
+- manual/character/1-3_Whatakeypresssets - Turn key presses into variables the rest of the entity can read.
+- manual/character/1-5_Lookingaroundandthecrosshair - Turn with the mouse, look up and down, and put a crosshair in the middle.
+- manual/character/1-7_Weaponsinhand - Swap weapons in the hand, and aim at what the crosshair is on.

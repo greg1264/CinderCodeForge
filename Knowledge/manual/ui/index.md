@@ -1,0 +1,18 @@
+# Index: manual/ui
+- manual/ui/2-10_Minimapandworldmap/ (12 files) - 2.10 Minimap and world map: A round minimap on the HUD, a big map in the menu, and a blip on anything you choose.
+- manual/ui/2-11_Troubleshooting/ (3 files) - 2.11 Troubleshooting: Something on the HUD or a menu is wrong. Find it fast.
+- manual/ui/2-12_RTSscreenunitsasmenubuttons/ (9 files) - 2.12 RTS screen: units as menu buttons: A 2D board on a menu page: a background picture, each unit a menu button the graph shows, hides and moves, and an optional snap grid. Schema
+- manual/ui/2-13_ShapedHUDbars/ (6 files) - 2.13 Shaped HUD bars: A bar can be any shape: a heart, a body, a curved strip. Two sprites make it: a track for the empty part, and a fill that is cut at the valu
+- manual/ui/2-14_Startingthegameonamenu/ (5 files) - 2.14 Starting the game on a menu: The game exe can open straight onto your start menu with no level loaded, or load a menu level as before. You pick which in SimpleUI; there
+- manual/ui/2-3_TheSimpleUIpane/ (7 files) - 2.3 The SimpleUI pane: Find your way around the HUD, menu and atlas editor inside Sandbox.
+- manual/ui/2-7_TheAtlasEditor/ (20 files) - 2.7 The Atlas Editor: Name the pictures in an atlas image so menus and the HUD can use them.
+- manual/ui/2-8_TheMenuEditor/ (9 files) - 2.8 The Menu Editor: Build menu pages with panels, labels, buttons and typing boxes.
+- manual/ui/2-9_SimpleUIMenuinthegame/ (12 files) - 2.9 Simple UI Menu in the game: Show your menu in game, and react to its buttons.
+- manual/ui/2-15_Menubuttonglow - A soft halo behind a menu panel, button or field, like the HUD bar glow. Always on, or only when the mouse or pad is on it (or ...
+- manual/ui/2-16_SimpleUIsettingsdialogMenuandAtlastools - Where the layout settings, the newer Menu tab buttons and the Atlas tab tools sit in the current SimpleUI pane.
+- manual/ui/2-17_Loadingpage - A loading screen made in SimpleUI: pick any menu page as the loading page and give one element the Progress role. It shows whil...
+- manual/ui/2-1_Howitfitstogether - How a HUD gets from SimpleUI onto the screen.
+- manual/ui/2-2_Thethreefilesandwheretheygo - Put the layout, the atlas and its image where the game finds them.
+- manual/ui/2-4_Slotsindexesandbindings - Connect HUD elements to numbers with slot numbers 1 to 6.
+- manual/ui/2-5_WiringitupinSchematyc - The nodes that feed the HUD.
+- manual/ui/2-6_ShowHUDandHideHUD - Hide the whole HUD, or just one slot.

@@ -1,0 +1,1 @@
+1.13 Doors: A hinged or sliding door, set up in properties and opened by the use key.

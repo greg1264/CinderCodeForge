@@ -1,0 +1,1 @@
+5.16 Simple Nodes: Make a Schematyc node, and its Flow Graph twin, by picking pins and a Logic: no C++ to type. Flow nodes with many In and Out pins come ready

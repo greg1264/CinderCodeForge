@@ -1,0 +1,6 @@
+# Index: manual/character/1-23_Flyingahelicopter
+- manual/character/1-23_Flyingahelicopter/00_Overview - Heli Driver: a helicopter from 0 (bare sim) to 1 (arcade), with its own keys, chase camera and spinning rotors.
+- manual/character/1-23_Flyingahelicopter/01_FlyingAHelicopterInDetail - Lift = up x collective x Max Lift x rotor speed squared, plus ground effect near the ground.
+- manual/character/1-23_Flyingahelicopter/02_Settings - Settings: Group, Rotor, Max Lift, Spool Time, Collective Rate, Start Collective, Torque Effect
+- manual/character/1-23_Flyingahelicopter/03_Nodes - Nodes: Node and pins, Enter Helicopter, Exit Helicopter, **Is Occupied** ['m', 'Out: Occupied'], Get Airspeed / Height / Vertic...
+- manual/character/1-23_Flyingahelicopter/04_Signals - From C++: CHeliDriverComponent in Components/HeliDriver.h (EnterHeli, ExitHeli, GetAirspeed ...

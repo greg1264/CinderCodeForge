@@ -1,0 +1,1 @@
+5.8 Simple Texture: materials and buildings: Write a material, or fill every slot of a building's material.

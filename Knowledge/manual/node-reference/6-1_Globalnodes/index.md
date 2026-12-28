@@ -1,0 +1,21 @@
+# Index: manual/node-reference/6-1_Globalnodes
+- manual/node-reference/6-1_Globalnodes/00_Overview - The 129 nodes that need no component, in 21 groups, and the C++ call for each.
+- manual/node-reference/6-1_Globalnodes/01_GlobalNodesInDetail - The groups are in A to Z order.
+- manual/node-reference/6-1_Globalnodes/02_Abilities - C++: Nodes::Abilities, in Components/GlobalNodes.h.
+- manual/node-reference/6-1_Globalnodes/03_Animations - C++: Nodes::Animations, in Components/GlobalNodes.h.
+- manual/node-reference/6-1_Globalnodes/04_Audio - C++: Nodes::Audio, in Components/GlobalNodes.h.
+- manual/node-reference/6-1_Globalnodes/05_Characters - C++: Nodes::Characters, in Components/GlobalNodes.h.
+- manual/node-reference/6-1_Globalnodes/06_Console - C++: Nodes::Console, in Components/GlobalNodes.h.
+- manual/node-reference/6-1_Globalnodes/07_DebugLog - C++: Nodes::DebugLog, in Components/GlobalNodes.h.
+- manual/node-reference/6-1_Globalnodes/08_Doors - C++: Nodes::Doors, in Components/GlobalNodes.h.
+- manual/node-reference/6-1_Globalnodes/09_GameTokens - C++: Nodes::GameTokens, in Components/GlobalNodes.h.
+- manual/node-reference/6-1_Globalnodes/10_GameplayTeamsInput - C++: Nodes::GameplayTeams, in Components/GlobalNodes.h.
+- manual/node-reference/6-1_Globalnodes/11_Level - C++: Nodes::Level, in Components/GlobalNodes.h.
+- manual/node-reference/6-1_Globalnodes/12_NamedSignals - C++: Nodes::NamedSignals, in Components/GlobalNodes.h.
+- manual/node-reference/6-1_Globalnodes/13_PlayersRange - C++: Nodes::Players, in Components/GlobalNodes.h.
+- manual/node-reference/6-1_Globalnodes/14_SkillsString - C++: Nodes::Skills, in Components/GlobalNodes.h.
+- manual/node-reference/6-1_Globalnodes/15_Types - C++: Nodes::Types, in Components/GlobalNodes.h.
+- manual/node-reference/6-1_Globalnodes/16_UIUtilities - C++: Nodes::UIUtilities, in Components/GlobalNodes.h.
+- manual/node-reference/6-1_Globalnodes/17_Vehicles - C++: Nodes::Vehicles, in Components/GlobalNodes.h.
+- manual/node-reference/6-1_Globalnodes/18_WeaponAttachments - C++: Nodes::WeaponAttachments, in Components/GlobalNodes.h.
+- manual/node-reference/6-1_Globalnodes/19_WorldSave - C++: Nodes::WorldSave, in Components/GlobalNodes.h.

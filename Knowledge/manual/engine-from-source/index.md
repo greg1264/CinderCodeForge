@@ -1,0 +1,12 @@
+# Index: manual/engine-from-source
+- manual/engine-from-source/8-6_RunningCMakeontheengine/ (7 files) - 8.6 Running CMake on the engine: CMake turns the engine source into a Visual Studio solution.
+- manual/engine-from-source/8-10_Keepingyourenginechangessafe - Your engine changes live only in your engine folder. Keep them findable.
+- manual/engine-from-source/8-11_Whenthesourcebuildgoeswrong - Symptoms, causes and fixes for every step in this section.
+- manual/engine-from-source/8-1_Launcherengineandsourceengine - What the source engine is, and when svfire needs it.
+- manual/engine-from-source/8-2_Requestingsourceaccess - Crytek gives the 5.7.1 source on request, through GitHub.
+- manual/engine-from-source/8-3_Gettingthecode - Clone CRYENGINE_Source to your own drive.
+- manual/engine-from-source/8-4_ThirdpartySDKs - Libraries Crytek may not put in the repository. Sandbox needs them.
+- manual/engine-from-source/8-5_VisualStudio2019 - The 5.7.1 engine is built with Visual Studio 2019 and toolset v142.
+- manual/engine-from-source/8-7_Buildingtheenginesolution - Build the engine DLLs and Sandbox in Visual Studio 2019.
+- manual/engine-from-source/8-8_Pointingsvfireatthesourceengine - Register the built engine, switch svfire to it, rebuild Game.dll.
+- manual/engine-from-source/8-9_Daytodayrebuildingafterachange - What to do after editing engine code, and when CMake is needed.

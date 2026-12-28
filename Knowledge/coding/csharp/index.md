@@ -1,0 +1,19 @@
+# Index: coding/csharp
+- coding/csharp/CancelAndTimeout - One token for "the user stopped it" and one for "it took too long".
+- coding/csharp/FileTypeByContent - Look at the first bytes, not at the file name or what the browser says.
+- coding/csharp/FirstThrowsWhenEmpty - The LINQ calls that throw when nothing is there, and the ones that don't.
+- coding/csharp/HashAPassword - Keep a salted, slow hash, never the password, and compare in fixed time.
+- coding/csharp/IsTheAnswerReallyJson - Check that an answer is JSON before you parse it, and show its first characters.
+- coding/csharp/JsonElementWithoutCrashes - Read single values from unknown JSON without an exception for each surprise.
+- coding/csharp/LocksAndAsync - Protect shared data with lock, and with SemaphoreSlim where something is awaited.
+- coding/csharp/NumbersAndCulture - Files and web use the invariant culture, the screen uses the user's.
+- coding/csharp/OneHttpClient - Share one HttpClient and put what changes on the request.
+- coding/csharp/OnlyOneInstance - A named mutex that lives as long as the program.
+- coding/csharp/ProjectFileBasics - A small project file for a desktop app, with files copied along and one .exe out.
+- coding/csharp/ReadABrokenFile - When a file can't be read, keep it, take the backup, and never save defaults over it.
+- coding/csharp/RunAnotherProgram - Run a tool without a hang, with safe arguments and a time limit.
+- coding/csharp/SaveAFileSafely - Write to a second file, then swap, and try again when a virus scanner holds it.
+- coding/csharp/TryTheNextAddress - Go to the next address on a dead line, but accept a real answer, also a "no".
+- coding/csharp/UniqueIds - Why time plus a small random number isn't enough, and what is.
+- coding/csharp/WorkQueueInTheBackground - A queue with one worker that survives failing jobs and stops cleanly.
+- coding/csharp/ZipFilesSafely - Pack a folder without its rubbish and unpack a foreign zip without surprises.

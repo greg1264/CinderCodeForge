@@ -1,0 +1,1 @@
+3.24 AI enemies and teams from code: The same AIs in C++: sides, spawn zones, one AI's brain, its signals and settings, and the death switch.

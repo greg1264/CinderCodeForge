@@ -1,0 +1,1 @@
+5.17 Engine change: game flow nodes: Schematyc nodes from game code with many In and Out pins, settings and memory per entity, like Flow Graph nodes. One CrySchematyc change; af
