@@ -385,10 +385,10 @@ namespace CppSnippetPad
 
         // ---------------------------------------------------------
         //  Load the Vulkan engine DLLs ourselves.
-        //  LLamaSharp 0.30 only ships a .NET 10 build and a "netstandard" build.
-        //  A .NET 8 app gets the netstandard build, which has no Vulkan auto-detect
-        //  and only looks for llama.dll in the app folder — not in runtimes\...\vulkan.
-        //  So we load the files and tell .NET where "llama", "ggml" etc. are.
+        //  This app is .NET 10, so it gets LLamaSharp's .NET 10 build. That build sets its own DLL resolver, and .NET allows
+        //  only ONE per assembly: never call NativeLibrary.SetDllImportResolver for LLamaSharp here, or its NativeApi fails with
+        //  "A resolver is already set for the assembly". We load the files (so we can report which one fails and why)
+        //  and tell LLamaSharp which llama.dll to use with NativeLibraryConfig.
         // ---------------------------------------------------------
         private static bool _nativeConfigured;
         private static readonly Dictionary<string, IntPtr> _nativeHandles = new(StringComparer.OrdinalIgnoreCase);
@@ -453,21 +453,20 @@ namespace CppSnippetPad
                 NativeSetupNote = "Some engine files would not load (Windows' reason):\n" +
                     string.Join("\n", errors.Select(kv => "  " + Path.GetFileName(kv.Key) + ": " + kv.Value));
 
-            // When LLamaSharp asks for "llama" (or "ggml", "mtmd"...), hand it the one we loaded.
-            try
+            var config = LLama.Native.NativeLibraryConfig.All;
+            if (_nativeHandles.ContainsKey("llama"))
             {
-                System.Runtime.InteropServices.NativeLibrary.SetDllImportResolver(
-                    typeof(LLama.LLamaWeights).Assembly,
-                    (name, _, _) =>
-                    {
-                        string key = Path.GetFileNameWithoutExtension(name);
-                        return _nativeHandles.TryGetValue(key, out var h) ? h : IntPtr.Zero;
-                    });
+                // The files are loaded already: LLamaSharp gets the same ones by full path.
+                config.WithLibrary(Path.Combine(dir, "llama.dll"), Path.Combine(dir, "mtmd.dll"));
+                return;
             }
-            catch (InvalidOperationException)
-            {
-                // LLamaSharp already set its own resolver (newer build) — then it finds the files itself.
-            }
+
+            // The Vulkan engine didn't load (a PC without a Vulkan driver): let go of the half-loaded files, so they don't mix
+            // with the CPU engine's own copies, and let LLamaSharp pick the CPU engine.
+            foreach (var f in Enumerable.Reverse(order))
+                if (_nativeHandles.Remove(Path.GetFileNameWithoutExtension(f), out var handle))
+                    System.Runtime.InteropServices.NativeLibrary.Free(handle);
+            config.WithCuda(false).WithVulkan(false);
         }
 
         /// <summary>
